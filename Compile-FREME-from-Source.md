@@ -5,7 +5,7 @@ git clone https://github.com/freme-project/ConversionServices.git
 ``` 
 **2. Create Maven artifacts in local repository.**
 
-We dont have a Maven repository yet so you have to create the ConversionServices artifact in order to compile Broker
+We dont have a Maven repository yet so you have to create and install the ConversionServices artifact in your local repository in order to compile Broker.
 ``` 
 cd ConversionServices
 mvn clean install
