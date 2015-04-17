@@ -1,6 +1,10 @@
 **Prerequisites**
 
-You need Java Development Kit (at least 7), Maven and Git.
+You need
+
+- Java Development Kit (at least 7)
+- Maven
+- Git
 
 **1. Download Sources**
 ``` 
@@ -16,7 +20,7 @@ mvn clean install
 cd ../Broker
 mvn clean install
 ``` 
-**3 Create the two Maven projects in eclipse**
+**3 Create the two Maven projects in your facorite IDE**
 
 The main executable is in project Broker, class eu.freme.broker.Broker
 
