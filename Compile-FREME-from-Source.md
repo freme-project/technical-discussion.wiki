@@ -1,3 +1,7 @@
+**Prerequisites**
+
+You need Java Development Kit (at least 7), Maven and Git.
+
 **1. Download Sources**
 ``` 
 git clone https://github.com/freme-project/Broker.git
