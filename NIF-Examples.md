@@ -202,14 +202,122 @@ Reusing ITS 2.0 RDF Ontology (link)
         nif:referenceContext <http://example.org/document/1#char=0,17>.
 
 
+***
 
 
+* the idea: model the translated content as separated NIF document (link)
+
+
+***
+
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+    @prefix vt: <http://www.w3.org/2005/11/its/rdf#> .
+    
+    // Input NIF document for translation.
+    <http://example.org/document/en#char=0,55>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "My destination is only a 'hop-and-a-skip' from my home."@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "55"^^xsd:nonNegativeInteger;
+        itsrdf:translate "yes" .
+    
+    // NIF document containing the translated content.
+    <http://example.org/document/de#char=0,57>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:anchorOf "Mein Ziel ist nur ein 'Katzen-sprung' von meinem Zuhause."@de;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "57"^^xsd:nonNegativeInteger;
+    
+    // Link between the translated document and the source.
+    <http://example.org/document/en#char=0,55>
+        vt:translatedAs <http://example.org/document/de#char=0,57>.
 
 
 # e-Terminology and NIF
 
+* input content to be processed - plain text or NIF
+* content with annotated terms in NIF
+
+
+***
+
+
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+    
+    // Input NIF document to be processed.
+    <http://example.org/document/1#char=0,131>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "A computer is a general purpose device that can be programmed to carry out a set of arithmetic or logical operations automatically."@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "131"^^xsd:nonNegativeInteger.
+    
+    // Annotated terminology in NIF.
+    <http://example.org/document/1#char=2,10>
+        a nif:String , nif:RFC5147String ;
+        nif:anchorOf "computer"@en;
+        itsrdf:termInfoRef <#1431254> ;
+        itsrdf:term "yes" ;
+        nif:referenceContext <http://example.org/document/1#char=0,131>.
+
+
+# e-Publishing
+
+* NIF to represent enriched content with schema.org metadata
+* visualize results in HTML; NIF -> HTML+microdata
+
+
+***
+
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+
+    // The NIF document.
+    <http://example.org/document/1#char=0,59>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "Gringoire, a practical philosopher of the streets of Paris."@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "59"^^xsd:nonNegativeInteger.
+    
+    // Annotated entity mention with link to DBpedia resource.
+    <http://example.org/document/1#char=0,9>
+        a nif:String , nif:RFC5147String ;
+        nif:anchorOf "Gringoire"@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "9"^^xsd:nonNegativeInteger.
+        itsrdf:taIdentRef <http://dbpedia.org/resource/Pierre_Gringoire> ;
+        nif:referenceContext <http://example.org/document/1#char=0,59>.
+    
+    // Visualised NIF: HTML + microdata.
+    <p><span about="http://dbpedia.org/resource/Pierre_Gringoire" property="schema:name">Gringoire</span>, a practical philosopher of the streets of Paris.</p>
 
 
 # e-Link and NIF
+
+Example 1. e-Link for data enrichment
+
+
+***
+
+    // Input: Annotated entity mention with link to a DBpedia resource.
+    <http://example.org/document/1#char=0,6>
+        a nif:String , nif:RFC5147String ;
+        nif:anchorOf "Berlin"@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "6"^^xsd:nonNegativeInteger;
+        itsrdf:taIdentRef <http://dbpedia.org/resource/Berlin> .
+
+    // Output Entity enriched with geo-coordinates.
+    <http://example.org/document/1#char=0,6>
+        a nif:String , nif:RFC5147String ;
+        nif:anchorOf "Berlin"@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "6"^^xsd:nonNegativeInteger;
+        itsrdf:taIdentRef <http://dbpedia.org/resource/Berlin>;
+        geo:lat "52.516666";
+        geo:long "13.383333" .	
+
+
 
 
