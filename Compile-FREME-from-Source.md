@@ -2,7 +2,7 @@
 
 You need
 
-- Java Development Kit (at least 7)
+- Java Runtime Edition and Java Development Kit (at least 7)
 - Maven
 - Git
 
@@ -22,5 +22,6 @@ mvn clean install
 ``` 
 **3 Create the two Maven projects in your facorite IDE**
 
-The main executable is in project Broker, class eu.freme.broker.Broker
+The main executable is in project Broker, class eu.freme.broker.Broker. When the main class is launched, a web server will listen at http://localhost:8080 . Right now the REST API consists of only one dummy endpoint:
 
+http://localhost:8080/e-translate/tilde?input=my%20text%20to%20translate
