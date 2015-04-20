@@ -1,17 +1,215 @@
 This pages provide several examples of using NIF and its role in FREME e-services.
 
-# Describing documents and annotations
 
-`@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .`
-`@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .`
-`@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .`
-`@prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .`
+# Describing documents with NIF
 
-`<http://example.org/document/1#char=0,11>`
-	`a nif:String , nif:Context , nif:RFC5147String ;`
-	`nif:isString "the content"^^xsd:string;`
-	`nif:beginIndex "0"^^xsd:nonNegativeInteger;`
-	`nif:endIndex "11"^^xsd:nonNegativeInteger;`
-	`nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .`
+* `nif:Context`: represents the document containing text
+* `nif:isString`: the actual content of the document
+    
+***
+
+    @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+    @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+    @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .`
+
+    <http://example.org/document/1#char=0,11>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "the content"^^xsd:string;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "11"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+
+# Describing Strings with NIF
+
+* `nif:String` - used to annotate strings in a document
+* `nif:anchorOf` - contains the string content
+
+***
+
+    @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+
+    <http://example.org/document/1#char=0,21>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "We talk about Xiamen."^^xsd:string;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "21"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+
+    <http://example.org/document/1#char=14,20>
+        a nif:String , nif:RFC5147String , nif:Word, nif:Phrase;
+        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:anchorOf "Xiamen"^^xsd:string ;
+        nif:beginIndex "14"^^xsd:nonNegativeInteger ;
+        nif:endIndex "20"^^xsd:nonNegativeInteger ;
+        nif:wasConvertedFrom <http://example.org?t=url&f=html&i=http://somewebpage.com#char=0,2820> ;
+        itsrdf:taIdentRef  <http://dbpedia.org/resource/Xiamen> .
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/City> ;
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/Settlement> ;
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/PopulatedPlace> ;
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/Place> ;
+
+# Keeping provenance in NIF
+
+* `nif:sourceURL` - used to link the `nif:Context` to the document URL
+* `nif:wasConvertedFrom` - more precise and pinpoints exact locations where a certain NIF String `wasConvertedFrom`
+
+***
+
+    @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    
+    <http://example.org/document/1#char=0,21>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "We talk about Xiamen."^^xsd:string;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "21"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+    
+    <http://example.org/document/1#char=14,20>
+        a nif:String , nif:RFC5147String , nif:Word, nif:Phrase ;
+        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:anchorOf "Xiamen"^^xsd:string ;
+        nif:beginIndex "14"^^xsd:nonNegativeInteger ;
+        nif:endIndex "20"^^xsd:nonNegativeInteger ;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+        nif:wasConvertedFrom <http://example.com/?informat=html&intype=url&input=http://differentday.blogspot.com/2007_01_01_archive.html/&xpath=/html/body[1]/h2[1]/span[1]/text()[1]>.
+	
+# Linking Strings with LOD Resources and Ontological Classes
+
+Reusing ITS 2.0 RDF Ontology (link)
+* `itsrdf:taIdentRef` - holds an IRI, which represents the String
+* `itsrdf:taClassRef` - holds an IRI, which describes the String class
+
+***
+
+    @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+    
+    <http://example.org/document/1#char=0,21>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "We talk about Xiamen."^^xsd:string;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "21"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+    
+    <http://example.org/document/1#char=14,20>
+        a nif:String , nif:RFC5147String , nif:Word, nif:Phrase ;
+        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:anchorOf "Xiamen"^^xsd:string ;
+        nif:beginIndex "14"^^xsd:nonNegativeInteger ;
+        nif:endIndex "20"^^xsd:nonNegativeInteger ;
+        itsrdf:taIdentRef  <http://dbpedia.org/resource/Xiamen> .
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/City> ;
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/PopulatedPlace> ;
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/Place> ;
+
+
+# e-Entity and NIF
+
+* results from e-entity services (NER) in NIF
+* input is a plain text (or NIF), output in NIF
+
+***
+
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+    
+    // NIF document for processing - named entity extraction.
+    <http://example.org/document/1#char=0,21>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "We talk about Xiamen."^^xsd:string;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "21"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+    
+    // Detected entity mention linked with its DBpedia representation and ontology class.
+    <http://example.org/document/1#char=14,20>
+        a nif:String , nif:RFC5147String , nif:Word, nif:Phrase ;
+        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:anchorOf "Xiamen"""^^xsd:string ;
+        nif:beginIndex "14"^^xsd:nonNegativeInteger ;
+        nif:endIndex "20"^^xsd:nonNegativeInteger ;
+        itsrdf:taIdentRef  <http://dbpedia.org/resource/Xiamen> .
+        itsrdf:taClassRef  <http://dbpedia.org/ontology/City> ;
+
+# e-Translation and NIF
+
+## Example 1.
+
+* input content to be enriched - plain text or NIF
+* translated content in target language represented as NIF
+* modelled as NIF with “help” of ITS 2.0
+
+***
+
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+    
+    // Input NIF document for translation.
+    <http://example.org/document/1#char=0,17>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "text to translate"@en;
+        itsrdf:translate "yes" ;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "17"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+    
+    // Translated document in NIF.
+    <http://example.org/document/1#char=0,17>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "text to translate"@en;
+        itsrdf:target "translated text"@fr ;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "17"^^xsd:nonNegativeInteger;
+        nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
+
+
+***
+
+## Example 2.
+
+* itsrdf:translate - selector for content intended for translation
+* can be attached individually to each NIF string
+
+
+***
+
+    @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+    @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
+    
+    // Input NIF document for translation.
+    <http://example.org/document/1#char=0,17>
+        a nif:String , nif:Context , nif:RFC5147String ;
+        nif:isString "text to translate"@en;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger;
+        nif:endIndex "3680"^^xsd:nonNegativeInteger.
+    
+    // String within the document intended for translation.
+    <http://example.org/document/1#char=0,4>
+        a nif:String , nif:RFC5147String ;
+        nif:anchorOf "text"@en;
+        itsrdf:translate "yes" ;
+        nif:referenceContext <http://example.org/document/1#char=0,17>.
+    
+    // String within the document not intended for translation.
+    <http://example.org/document/1#char=8,17>
+        a nif:String , nif:RFC5147String ;
+        nif:anchorOf "translate"@en;
+        itsrdf:translate "no" ;
+        nif:referenceContext <http://example.org/document/1#char=0,17>.
+
+
+
+
+
+
+# e-Terminology and NIF
+
+
+
+# e-Link and NIF
 
 
