@@ -273,7 +273,7 @@ Reusing ITS 2.0 RDF Ontology (link)
         nif:referenceContext <http://example.org/document/1#char=0,131>.
 
 
-# e-Publishing
+# e-Publishing and NIF
 
 * NIF to represent enriched content with schema.org metadata
 * visualize results in HTML; NIF -> HTML+microdata
