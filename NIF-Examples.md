@@ -295,7 +295,7 @@ Reusing ITS 2.0 RDF Ontology (link)
 
 # e-Link and NIF
 
-Example 1. e-Link for data enrichment
+* Enriching content with additional information.
 
 
 ***
