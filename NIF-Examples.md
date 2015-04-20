@@ -1,7 +1,16 @@
 This pages provide several examples of using NIF and its role in FREME e-services.
 
-Contents:
+## Contents:
+
 1. [Describing documents with NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#user-content-describing-documents-with-nif)
+2. [Describing Strings with NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#describing-strings-with-nif)
+3. [Keeping provenance in NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#Keeping-provenance-in-NIF)
+4. [Linking Strings with LOD Resources and Ontological Classes](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#Linking-Strings-with-LOD-Resources-and-Ontological-Classes)
+5. [e-Entity and NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#e-Entity-and-NIF)
+5. [e-Translation and NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#e-Entity-and-NIF)
+5. [e-Publishing and NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#e-publishing-and-NIF)
+5. [e-Terminology and NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#e-terminology-and-NIF)
+5. [e-Link and NIF](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples/#e-link-and-NIF)
 
 # Describing documents with NIF
 
@@ -319,6 +328,5 @@ Reusing ITS 2.0 RDF Ontology (link)
         itsrdf:taIdentRef <http://dbpedia.org/resource/Berlin>;
         geo:lat "52.516666";
         geo:long "13.383333" .	
-
 
 
