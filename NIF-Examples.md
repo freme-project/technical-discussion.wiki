@@ -268,7 +268,7 @@ Reusing ITS 2.0 RDF Ontology (link)
     <http://example.org/document/1#char=2,10>
         a nif:String , nif:RFC5147String ;
         nif:anchorOf "computer"@en;
-        itsrdf:termInfoRef <#1431254> ;
+        itsrdf:termInfoRef <http://term.tilde.com/terms/collectionX#1431254> ;
         itsrdf:term "yes" ;
         nif:referenceContext <http://example.org/document/1#char=0,131>.
 
