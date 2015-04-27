@@ -50,7 +50,7 @@ This pages provide several examples of using NIF and its role in FREME e-service
 
     <http://example.org/document/1#char=14,20>
         a nif:String , nif:RFC5147String , nif:Word, nif:Phrase;
-        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:referenceContext <http://example.org/document/1#char=0,21> ;
         nif:anchorOf "Xiamen"^^xsd:string ;
         nif:beginIndex "14"^^xsd:nonNegativeInteger ;
         nif:endIndex "20"^^xsd:nonNegativeInteger ;
@@ -80,7 +80,7 @@ This pages provide several examples of using NIF and its role in FREME e-service
     
     <http://example.org/document/1#char=14,20>
         a nif:String , nif:RFC5147String , nif:Word, nif:Phrase ;
-        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:referenceContext <http://example.org/document/1#char=0,21> ;
         nif:anchorOf "Xiamen"^^xsd:string ;
         nif:beginIndex "14"^^xsd:nonNegativeInteger ;
         nif:endIndex "20"^^xsd:nonNegativeInteger ;
@@ -108,7 +108,7 @@ Reusing ITS 2.0 RDF Ontology (link)
     
     <http://example.org/document/1#char=14,20>
         a nif:String , nif:RFC5147String , nif:Word, nif:Phrase ;
-        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:referenceContext <http://example.org/document/1#char=0,21> ;
         nif:anchorOf "Xiamen"^^xsd:string ;
         nif:beginIndex "14"^^xsd:nonNegativeInteger ;
         nif:endIndex "20"^^xsd:nonNegativeInteger ;
@@ -139,7 +139,7 @@ Reusing ITS 2.0 RDF Ontology (link)
     // Detected entity mention linked with its DBpedia representation and ontology class.
     <http://example.org/document/1#char=14,20>
         a nif:String , nif:RFC5147String , nif:Word, nif:Phrase ;
-        nif:referenceContext <http://example.org/document/1#char=0,3680> ;
+        nif:referenceContext <http://example.org/document/1#char=0,21> ;
         nif:anchorOf "Xiamen"""^^xsd:string ;
         nif:beginIndex "14"^^xsd:nonNegativeInteger ;
         nif:endIndex "20"^^xsd:nonNegativeInteger ;
