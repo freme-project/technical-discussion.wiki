@@ -155,7 +155,7 @@ Reusing ITS 2.0 RDF Ontology (link)
 * modelled as NIF with “help” of ITS 2.0
 
 ***
-
+    @prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
     @prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
     @prefix itsrdf: <http://www.w3.org/2005/11/its/rdf#> .
     
@@ -176,8 +176,6 @@ Reusing ITS 2.0 RDF Ontology (link)
         nif:beginIndex "0"^^xsd:nonNegativeInteger;
         nif:endIndex "17"^^xsd:nonNegativeInteger;
         nif:sourceUrl <http://differentday.blogspot.com/2007_01_01_archive.html> .
-
-
 ***
 
 ## Example 2.
