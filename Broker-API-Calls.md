@@ -9,7 +9,7 @@ All API calls support the header "Accept" that controls the NIF output format. D
 * text/turtle
 * application/json+ld
 
-# Tilde e-Translate
+# Tilde e-Translation
 
 Tilde e-Translate has endpoint http://example.com/e-translate/tilde . It supports only HTTP POST requests.
 Input parameters can be submitted via URL or via form-data post body:
