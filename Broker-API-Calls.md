@@ -19,5 +19,6 @@ Input parameters can be submitted via URL or via form-data post body:
 * translation-system-id: temporary until tilde has finished the new api
 * source-lang: source language, e.g. "de" or "en"
 * target-lang: target language, e.g. "de" or "en"
+* domain: unused optional dummy parameter
 
 Example call for local broker: http://localhost:8080/e-translate/tilde?input=hello world&input-type=plaintext&client-id=u-bd13faca-b816-4085-95d5-05373d695ab7&source-lang=de&target-lang=en&translation-system-id=smt-76cd2e73-05c6-4d51-b02f-4fc9c4d40813
