@@ -11,7 +11,7 @@ All API calls support the header "Accept" that controls the NIF output format. D
 
 # Tilde e-Translation
 
-The API will be updated as soon as Tilde releases the new version of TildeMT.
+The API will be changed as soon as Tilde releases the new version of TildeMT.
 
 Tilde e-Translate has endpoint http://example.com/e-translate/tilde . It supports only HTTP POST requests.
 Parameters can be submitted via URL or via form-data post body:
