@@ -22,3 +22,7 @@ This repository holds the source codes for ConversionServices. Its issue system 
 # sandbox
 
 This repository holds the source codes for the Javascript sandbox of FREME
+
+# services
+
+This repository holds the life version of the Javascript sandbox. Right now it contains only dummy codes.
