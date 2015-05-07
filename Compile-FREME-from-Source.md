@@ -1,4 +1,4 @@
-**Prerequisites**
+# Prerequisites
 
 You need
 
@@ -6,23 +6,36 @@ You need
 - Maven
 - Git
 
-**1. Download Sources**
+# 1. Download Sources
 ``` 
 git clone https://github.com/freme-project/Broker.git
 git clone https://github.com/freme-project/ConversionServices.git
+git clone https://https://github.com/freme-project/e-Services.git
 ``` 
-**2. Create Maven artifacts in local repository**
+# 2. Create Maven artifacts in local repository
 
 We dont have a Maven repository yet so you have to create and install the ConversionServices artifact in your local repository in order to compile Broker.
 ``` 
 cd ConversionServices
 mvn clean install
+cd ../e-services/e-entity
+mvn clean install
+cd ../e-link
+mvn clean install
 cd ../Broker
 mvn clean install
-``` 
-**3 Create the two Maven projects in your favorite IDE**
+```
 
-The main executable is in project Broker, class eu.freme.broker.Broker. When the main class is launched, a web server will listen at http://localhost:8080 . Right now the REST API consists of only one dummy endpoint:
+# 3. Create Executable jar
+In broker folder do
 ```
-http://localhost:8080/e-translate/tilde?input=my%20text%20to%20translate
+mvn package
 ```
+This creates a jar Broker-***.jar in the folder target/, where *** is the version number.
+
+# 4. Start server
+```
+cd target
+java -jar Broker-0.0.1-SNAPSHOT.jar
+````
+This starts freme on http://localhost:8080
