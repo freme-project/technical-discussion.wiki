@@ -27,9 +27,10 @@ Example call for local broker: POST http://rv1460.1blu.de:8080/e-translate/tilde
 
 # e-Entity
 
-Example call: POST http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1&inputType=text/turtle
-Attach the content of [this file](https://github.com/freme-project/e-Services/blob/master/e-link/src/main/resources/data/data.ttl) as a POST variable named input to the request.
+Example call: POST http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?text=This+is+Germany
 
 # e-Link
 
-Example call: 
+Example call: POST http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1&inputType=text/turtle
+
+Attach the content of [this file](https://github.com/freme-project/e-Services/blob/master/e-link/src/main/resources/data/data.ttl) as a POST variable named input to the request.
