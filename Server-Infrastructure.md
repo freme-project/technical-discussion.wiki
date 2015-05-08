@@ -1,10 +1,25 @@
 # Development server
-* url: rv1443.1blu.de
+* url: http://rv1443.1blu.de
 * ip: 178.254.26.119
 
+## Services
+
+### Jenkins
+
+Jenkins runs on http://rv1443.1blu.de/jenkins. You can login with your GitHub credentials.
+
+### Sonatype Nexus Maven Repository
+
+The development server hosts a Sonatype Nexus Maven Repository to distribute Maven artifacts on http://rv1443.1blu.de/nexus.
+
 # Live server
-* url: rv1460.1blu.de
+* url: http://rv1460.1blu.de
 * ip: 178.254.26.140
+
+## Services
+
+### FREME API
+http://rv1460.1blu.de:8080/
 
 # SSH access
 
