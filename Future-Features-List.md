@@ -1,5 +1,9 @@
 This list of features is not complete and some entries are not valid.
 
+# General
+
+* logging
+
 # Broker / REST API
 
 * https connections to broker
