@@ -55,9 +55,9 @@ The service has base URI `http://rv1460.1blu.de:8080/e-link/{engine-name}`. It r
 
 Following set of parameters are supported:
 
-* `templateid`: plain text sent as value of the `input` parameter (part of the URL)
-* `informat`: unused optional dummy parameter
-* `outformat`: unused optional dummy parameter
+* `templateid`: the ID of the template to be used for enrichment
+* `informat`: specifies in what format the data sent for enrichment is
+* `outformat`: specifies in what format the enriched data should be returned
 
 `Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
 
