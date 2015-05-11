@@ -26,11 +26,33 @@ Parameters can be submitted via URL or via form-data post body:
 Example call for local broker: POST http://rv1460.1blu.de:8080/e-translate/tilde?input=hello+world&input-type=plaintext&client-id=u-bd13faca-b816-4085-95d5-05373d695ab7&source-lang=de&target-lang=en&translation-system-id=smt-76cd2e73-05c6-4d51-b02f-4fc9c4d40813
 
 # e-Entity
+The service has base URI `http://rv1460.1blu.de:8080/e-entity/{engine-name}` and it can currently process only English texts. It supports GET and POST requests.
 
-Example call: POST http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?text=This+is+Germany
+#### Parameters
+
+Following set of parameters are supported:
+
+* `input`: plain text sent as value of the `input` parameter (part of the URL)
+* `language`: unused optional dummy parameter
+
+The service also accepts text sent as NIF document. The text of the `nif:isString` property (attached to the `nif:Context` document) will be used for processing.
+
+The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotlight`). The specific parameters of the DBpedia Spotlight are as follows:
+
+* `confidence`: e-entity implementation specific parameter.
+
+#### Examples:
+
+    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&input=This+is+Germany." -H "Accept: text/turtle"
+
+    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&input=This+is+Germany." -H "Accept: application/json-ld"
+
+    curl -X POST -d @../src/main/resources/data/data.ttl "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight/?confidence=0.3" -H "Content-Type: text/turtle" -H "Accept: text/turtle"
 
 # e-Link
 
-Example call: POST http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1&inputType=text/turtle
+#### Examples:
+
+POST http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1&inputType=text/turtle
 
 Attach the content of [this file](https://github.com/freme-project/e-Services/blob/master/e-link/src/main/resources/data/data.ttl) as a POST variable named input to the request.
