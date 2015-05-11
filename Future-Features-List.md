@@ -5,6 +5,7 @@ This list of features is not complete and some entries are not valid.
 * https connections to broker
 * CORS support
 * beautiful API URLs
+* Pipelining
 
 # Server / Development Infrastructure
 
