@@ -10,6 +10,7 @@ This list of features is not complete and some entries are not valid.
 * CORS support
 * beautiful API URLs
 * Pipelining
+* Integration tests
 
 # Server / Development Infrastructure
 
