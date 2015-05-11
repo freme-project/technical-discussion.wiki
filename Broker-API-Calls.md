@@ -51,8 +51,16 @@ The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotli
 
 # e-Link
 
+The service has base URI `http://rv1460.1blu.de:8080/e-link/{engine-name}`. It receives NIF document (with annotated entities) and performs enrichment with pre-defined templates.
+
+Following set of parameters are supported:
+
+* `templateid`: plain text sent as value of the `input` parameter (part of the URL)
+* `informat`: unused optional dummy parameter
+* `outformat`: unused optional dummy parameter
+
+`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
+
 #### Examples:
 
-POST http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1&inputType=text/turtle
-
-Attach the content of [this file](https://github.com/freme-project/e-Services/blob/master/e-link/src/main/resources/data/data.ttl) as a POST variable named input to the request.
+`curl -X POST -d @data.ttl "http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle" `
