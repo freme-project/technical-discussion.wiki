@@ -17,6 +17,7 @@ This list of features is not complete and some entries are not valid.
 * Maven repository
 * Continuous Integration Server
 ** Automatic way to publish FREME binaries
+* HTTP Monitoring of FREME live API
 
 # e-Link
 
