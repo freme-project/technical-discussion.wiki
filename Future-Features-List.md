@@ -1,0 +1,22 @@
+This list of features is not complete and some entries are not valid.
+
+# Broker / REST API
+
+* https connections to broker
+* CORS support
+* beautiful API URLs
+
+# Server / Development Infrastructure
+
+* Maven repository
+* Continuous Integration Server
+** Automatic way to publish FREME binaries
+
+# e-Link
+
+* Linked Data Fragments
+
+# e-Internationalization
+
+* XLIFF -> NIF converter
+* NIF -> XLIFF converter
