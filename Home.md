@@ -6,7 +6,7 @@
 
 # Technical details
 
-[Compile FREME from Source](https://github.com/freme-project/technical-discussion/wiki/Compile-FREME-from-Source) is a tutorial about how to get started as a FREME developer.
+[FREME developers getting started](https://github.com/freme-project/technical-discussion/wiki/Developers-getting-started-guide) is a tutorial about how to get started as a FREME developer.
 
 [NIF Examples](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples) provides examples for the usage of NIF for each e-Service.
 
