@@ -6,24 +6,23 @@ You need
 - Maven
 - Git
 
-# 1. Download Sources
-``` 
-git clone https://github.com/freme-project/Broker.git
-git clone https://github.com/freme-project/ConversionServices.git
-git clone https://https://github.com/freme-project/e-Services.git
-``` 
-# 2. Create Maven artifacts in local repository
+# Add maven repository credentials
 
-We dont have a Maven repository yet so you have to create and install the ConversionServices artifact in your local repository in order to compile Broker.
-``` 
-cd ConversionServices
-mvn clean install
-cd ../e-services/e-entity
-mvn clean install
-cd ../e-link
-mvn clean install
-cd ../Broker
-mvn clean install
+We have a private maven repository. You need to provide username and password for this repository. To do so, please create a file settings.xml with the following content. The location is ~/.m2/settings.xml on linux / mac and USERHOME/.m2/settings.xml on windows systems.
+ 
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                  http://maven.apache.org/xsd/settings-1.0.0.xsd">
+  <servers>
+    <server>
+      <id>freme-nexus</id>
+      <username>freme-nexus</username>
+      <password>j$pN.aig</password>
+    </server>
+  </servers>
+</settings>
 ```
 
 # 3. Create Executable jar
