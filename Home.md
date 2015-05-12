@@ -14,4 +14,4 @@
 
 # Management
 
-[Future Feature List](https://github.com/freme-project/technical-discussion/wiki/Future-Features-List) lists features that will be integrated in the future.
+[Future Feature List](https://github.com/freme-project/technical-discussion/wiki/Future-Features-List) collects features that will be integrated in FREME in one of the next versions.
