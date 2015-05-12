@@ -24,6 +24,3 @@ This list of features is not complete and some entries are not valid.
 * Linked Data Fragments
 
 # e-Internationalization
-
-* XLIFF -> NIF converter
-* NIF -> XLIFF converter
