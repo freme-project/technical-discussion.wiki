@@ -6,11 +6,11 @@
 
 ### Jenkins
 
-Jenkins runs on http://rv1443.1blu.de/jenkins. You can login with your GitHub credentials.
+Jenkins runs on http://rv1443.1blu.de:8082. You can login with your GitHub credentials.
 
 ### Sonatype Nexus Maven Repository
 
-The development server hosts a Sonatype Nexus Maven Repository to distribute Maven artifacts on http://rv1443.1blu.de/nexus.
+The development server hosts a Sonatype Nexus Maven Repository to distribute Maven artifacts on http://rv1443.1blu.de/nexus. There is one user for everyone with username / password: freme-nexus / j$pN.aig
 
 # Live server
 * url: http://rv1460.1blu.de
