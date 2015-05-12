@@ -1,1 +1,17 @@
-#FREME Wiki
+# Getting started
+
+[Broker API Calls](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls) informs about the API calls that the current version of FREME supports.
+
+[FREME on GitHub](https://github.com/freme-project/technical-discussion/wiki/FREME-on-GitHub) explains the structure of the GitHub repositories
+
+# Technical details
+
+[Compile FREME from Source](https://github.com/freme-project/technical-discussion/wiki/Compile-FREME-from-Source) is a tutorial about how to get started as a FREME developer.
+
+[NIF Examples](https://github.com/freme-project/technical-discussion/wiki/NIF-Examples) provides examples for the usage of NIF for each e-Service.
+
+[Server Infrastructure](https://github.com/freme-project/technical-discussion/wiki/Server-Infrastructure) lists information about the FREME servers and the services installed on these servers.
+
+# Management
+
+[Future Feature List](https://github.com/freme-project/technical-discussion/wiki/Future-Features-List) lists features that will be integrated in the future.
