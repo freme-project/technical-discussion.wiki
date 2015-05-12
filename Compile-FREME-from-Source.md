@@ -25,14 +25,17 @@ We have a private maven repository. You need to provide username and password fo
 </settings>
 ```
 
-# 3. Create Executable jar
-In broker folder do
+Now you can git clone any of the Git repositories. Maven will automatically download FREME dependencies from the maven repository. When you push a change to GitHub master branch then the Jenkins server will automatically create a new maven artifact and upload that artifact to Jenkins. So the maven repository always reflects the state of the master branches in the repositories.
+
+# Create Executable jar
 ```
+git clone https://github.com/freme-project/Broker.git
+cd Broker
 mvn package
 ```
 This creates a jar Broker-***.jar in the folder target/, where *** is the version number.
 
-# 4. Start server
+# Start server
 ```
 cd target
 java -jar Broker-0.0.1-SNAPSHOT.jar
