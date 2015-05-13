@@ -9,6 +9,7 @@ This list of features is not complete and some entries are not valid.
 * beautiful API URLs
 * Pipelining
 * Integration tests
+* Integrate NIF validator in Broker and test cases to ensure that all in / out NIF is valid
 
 # Server / Development Infrastructure
 
