@@ -29,6 +29,7 @@ This list of features is not complete and some entries are not valid.
 # e-Entity
 
 * Domain system: The current idea is that each domain consists of a list of RDF classes. When e-Entity is called with the domain parameter, then only entities that match a class from the domain class list will be retrieved. So the domain is a filter.
+* add entityclassifier.eu
 
 # e-Terminology
 
