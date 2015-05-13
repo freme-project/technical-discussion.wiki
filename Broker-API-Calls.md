@@ -13,7 +13,7 @@ All API calls support the header "Accept" that controls the NIF output format. D
 
 The API will be changed as soon as Tilde releases the new version of TildeMT.
 
-Tilde e-Translate has endpoint http://rv1460.1blu.de:8080/e-translate/tilde . It supports only HTTP POST requests.
+Tilde e-Translate has endpoint http://rv1460.1blu.de:8080/e-translation/tilde . It supports only HTTP POST requests.
 Parameters can be submitted via URL or via form-data post body:
 * input: plaintext or NIF
 * inputType: see above
