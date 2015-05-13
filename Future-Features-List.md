@@ -12,7 +12,6 @@ This list of features is not complete and some entries are not valid.
 
 # Server / Development Infrastructure
 
-* Maven repository
 * Continuous Integration Server
     * Automatic way to publish FREME binaries
 * HTTP Monitoring of FREME live API
@@ -20,6 +19,12 @@ This list of features is not complete and some entries are not valid.
 # e-Link
 
 * Linked Data Fragments
+* Make available the most important datasets from requirement gathering
+    * Bloomberg
+    * EventMedia
+    * BabelNET
+    * GeoNames
+    * Europeana
 
 # e-Entity
 
