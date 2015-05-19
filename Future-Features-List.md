@@ -27,6 +27,8 @@ This list of features is not complete and some entries are not valid.
     * BabelNET
     * GeoNames
     * Europeana
+* Support externalized configuration of templates using text files or a database
+* API call to list available templates
 
 # e-Entity
 
