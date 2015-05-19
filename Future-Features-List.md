@@ -30,15 +30,14 @@ This list of features is not complete and some entries are not valid.
     * Bloomberg - its an API, not dataset.
 * Support externalized configuration of templates using text files or a database (OK)
 * API endpoint for manipulation with templates (create, read, update, delete)
-
-Filtered out features:
-
-* Linked Data Fragments (LDF) - this is out of the scope of e-Link, LDF is just a Linked Data dataset deployment system. e-Link is using LDF endpoints to access data for enrichment.
+* support for Linked Data Fragments
 
 # e-Entity
 
+* Integration of external knowledge bases and linking to against different knowledge bases
 * Domain system: The current idea is that each domain consists of a list of RDF classes. When e-Entity is called with the domain parameter, then only entities that match a class from the domain class list will be retrieved. So the domain is a filter.
-* add entityclassifier.eu
+* Integrate Entityclassifier.eu
+* Add support for additional languages
 
 # e-Terminology
 
