@@ -10,6 +10,7 @@ This list of features is not complete and some entries are not valid.
 * Pipelining
 * Integration tests
 * Integrate NIF validator in Broker and test cases to ensure that all in / out NIF is valid
+* FREME API key
 
 # Server / Development Infrastructure
 
