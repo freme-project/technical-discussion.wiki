@@ -21,15 +21,19 @@ This list of features is not complete and some entries are not valid.
 
 # e-Link
 
-* Linked Data Fragments
+* GUI for manipulation with templates?
 * Make available the most important datasets from requirement gathering
-    * Bloomberg
-    * EventMedia
-    * BabelNET
-    * GeoNames
-    * Europeana
-* Support externalized configuration of templates using text files or a database
-* API call to list available templates
+    * EventMedia - (OK, but the license is not clear).
+    * BabelNET (OK, but should be checked by the BC partners - the license restricts commercial usage.)
+    * GeoNames (OK)
+    * Europeana (OK)
+    * Bloomberg - its an API, not dataset.
+* Support externalized configuration of templates using text files or a database (OK)
+* API endpoint for manipulation with templates (create, read, update, delete)
+
+Filtered out features:
+
+* Linked Data Fragments (LDF) - this is out of the scope of e-Link, LDF is just a Linked Data dataset deployment system. e-Link is using LDF endpoints to access data for enrichment.
 
 # e-Entity
 
