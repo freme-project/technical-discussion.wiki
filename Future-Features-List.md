@@ -38,3 +38,8 @@ This list of features is not complete and some entries are not valid.
 * Implement first version of e-Terminology
 
 # e-Internationalization
+
+# e-Publishing
+
+* Implement first version of e-Publishing
+* We still have to specify the feature set of the first version of e-Publishing
