@@ -1,24 +1,44 @@
 # General
 
-The Broker listens on port 8080. All API calls support the parameter "inputType". Valid values are
-* plaintext
-* text/turtle
-* application/json+ld
+This section defines the default parameter set for all FREME e-Services. The parameters have a long and a short form. If both are set, the long form overrides the short form. The API follows the most important points from [NIF API specifications](http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html). All FREME api endpoints accept only HTTP POST requests.
 
-All API calls support the header "Accept" that controls the NIF output format. Default value is application/json+ld. Valid values are
-* text/turtle
-* application/json+ld
+* input (short form: i):
+    * input of the e-Service in plaintext or nif
+    * No default
+    * Depends on informat and intype
+* informat (short form: f):
+    * format of input parameter.
+    * possible values
+        * text (plaintext)
+        * text/turtle (default)
+        * application/json+ld
+* outformat (short form: o):
+    * output format
+    * possible values
+        * text/turtle (default)
+        * application/json+ld
+* prefix (short form: p)
+    * Controls the url of rdf resources generated from plaintext. Has default value "http://freme-project.eu/"
+
+The following header values are used by all FREME e-Services
+* Accept
+    * possible values
+        * text/turtle (default)
+        * application/json-üd
+    * When parameter outformat is set then the Accept header is not used by FREME api
+* Content-Type
+    * possible values
+        * text/turtle (default)
+        * application/json-üd
+    * When parameter informat is set then the Content-Type header is not used by FREME api    
+
 
 # Tilde e-Translation
 
-The API will be changed as soon as Tilde releases the new version of TildeMT.
-
-Tilde e-Translate has endpoint http://rv1460.1blu.de:8080/e-translate/tilde . It supports only HTTP POST requests.
+Tilde e-Translate has endpoint http://rv1460.1blu.de:8080/e-translation/tilde.
 Parameters can be submitted via URL or via form-data post body:
-* input: plaintext or NIF
-* inputType: see above
 * client-id: temporary until tilde has finished the new api
-* translation-system-id: temporary until tilde has finished the new api
+* translation-system-id: temporary until tilde has finished the new api. Check [here](https://services.tilde.com/translationsystems) for a list of available translation systems.
 * source-lang: source language, e.g. "de" or "en". This control right now only the annotation in NIF. The source language for translation is currently controlled by translation-system-id
 * target-lang: target language, e.g. "de" or "en". This control right now only the annotation in NIF. The target language for translation is currently controlled by translation-system-id
 * domain: unused optional dummy parameter
