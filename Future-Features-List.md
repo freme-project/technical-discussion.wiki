@@ -13,6 +13,7 @@ This list of features is not complete and some entries are not valid.
 * FREME API key
 * Add support for RDF formats N3, NTRIPLES, RDFXML
 * Support more charsets than only UTF-8
+* Read input data from URI / support NIF parameter informat
 
 # Server / Development Infrastructure
 
