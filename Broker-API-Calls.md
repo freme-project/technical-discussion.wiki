@@ -43,7 +43,7 @@ Parameters can be submitted via URL or via form-data post body:
 * target-lang: target language, e.g. "de" or "en". This control right now only the annotation in NIF. The target language for translation is currently controlled by translation-system-id
 * domain: unused optional dummy parameter
 
-Example call for local broker: POST http://rv1460.1blu.de:8080/e-translate/tilde?input=hello+world&input-type=plaintext&client-id=u-bd13faca-b816-4085-95d5-05373d695ab7&source-lang=de&target-lang=en&translation-system-id=smt-76cd2e73-05c6-4d51-b02f-4fc9c4d40813
+Example call for local broker: POST http://rv1460.1blu.de:8080/e-translation/tilde?input=hello+world&informat=text&client-id=u-bd13faca-b816-4085-95d5-05373d695ab7&source-lang=en&target-lang=de&translation-system-id=smt-76cd2e73-05c6-4d51-b02f-4fc9c4d40813
 
 # e-Entity
 The service has base URI `http://rv1460.1blu.de:8080/e-entity/{engine-name}` and it can currently process only English texts. It supports GET and POST requests.
