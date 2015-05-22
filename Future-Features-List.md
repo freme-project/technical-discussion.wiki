@@ -12,6 +12,7 @@ This list of features is not complete and some entries are not valid.
 * Integrate NIF validator in Broker and test cases to ensure that all in / out NIF is valid
 * FREME API key
 * Add support for RDF formats N3, NTRIPLES, RDFXML
+* Support more charsets than only UTF-8
 
 # Server / Development Infrastructure
 
