@@ -59,7 +59,7 @@ The service also accepts text sent as NIF document. The text of the `nif:isStrin
 
 The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotlight`). The specific parameters of the DBpedia Spotlight are as follows:
 
-* `confidence`: e-entity implementation specific parameter.
+* `confidence`: specific parameter for the DBpedia Spotlight NER system. It is an optional parameter with default value set to 0.3.
 
 #### Examples:
 
