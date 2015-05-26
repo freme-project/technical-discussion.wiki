@@ -86,8 +86,9 @@ Following set of parameters are supported:
 `curl -X POST -d @data.ttl "http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle" `
 
 #### Available templates:
-##### template id=1
-##### Description: enriches named entities in the input document with a list of museums close to that entity. The template is executed for every named entity in the input document.
+**Template id**: 1
+
+**Description:** enriches named entities in the input document with a list of museums close to that entity. The template is executed for every named entity in the input document.
 ##### SPARQL endpoint http://dbpedia.org/sparql
     PREFIX dbpedia: <http://dbpedia.org/resource/>
     PREFIX dbpedia-owl: <http://dbpedia.org/ontology/>
