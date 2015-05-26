@@ -49,5 +49,22 @@ This list of features is not complete and some entries are not valid.
 
 # e-Publishing
 
-* Implement first version of e-Publishing
-* We still have to specify the feature set of the first version of e-Publishing
+## Second Prototype
+- convert HTML-files to EPUB3
+    - input
+        - zip-file
+            - HTML, CSS, images, video, audio, JavaScript
+        - metadata parameters (JSON object)
+            - table of contents (JSON object; optional; if not specified we do a best effort to generate TOC)
+            - path to cover image in the zip-file.
+    - output
+        - EPUB-file
+
+## Future Prototype
+- convert NIF to HTML (using schema.org)
+    - input:
+       - NIF
+       - encoding parameter for metadata in html: JSON-LD, Microdata, RDFa
+    - output
+        - HTML-file
+        - metadata (using schema.org) in the HTML-file
