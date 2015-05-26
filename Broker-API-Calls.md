@@ -84,3 +84,21 @@ Following set of parameters are supported:
 #### Examples:
 
 `curl -X POST -d @data.ttl "http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle" `
+
+#### Available templates:
+##### template id=1
+##### Description: enriches named entities in the input document with a list of museums close to that entity. The template is executed for every named entity in the input document.
+##### SPARQL endpoint http://dbpedia.org/sparql
+    PREFIX dbpedia: <http://dbpedia.org/resource/>
+    PREFIX dbpedia-owl: <http://dbpedia.org/ontology/>
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+    CONSTRUCT {
+        ?museum <http://xmlns.com/foaf/0.1/based_near> <@@@entity_uri@@@> .
+    }
+    WHERE {
+        <@@@entity_uri@@@> geo:geometry ?citygeo .
+        ?museum rdf:type <http://schema.org/Museum> .
+        ?museum geo:geometry ?museumgeo .
+        FILTER (<bif:st_intersects>(?museumgeo, ?citygeo, 10))
+    } LIMIT 10
