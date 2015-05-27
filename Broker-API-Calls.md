@@ -63,9 +63,9 @@ The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotli
 
 #### Examples:
 
-    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&input=This+is+Germany." -H "Accept: text/turtle"
+    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: text/turtle"
 
-    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&input=This+is+Germany." -H "Accept: application/json-ld"
+    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: application/json+ld"
 
     curl -X POST -d @../src/main/resources/data/data.ttl "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight/?confidence=0.3" -H "Content-Type: text/turtle" -H "Accept: text/turtle"
 
