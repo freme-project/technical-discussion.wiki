@@ -52,7 +52,10 @@ The service has base URI `http://rv1460.1blu.de:8080/e-entity/{engine-name}` and
 
 Following set of parameters are supported:
 
-* `input`: plain text sent as value of the `input` parameter (part of the URL)
+* `input`: plain text sent as value of the `input` parameter (part of the URL). Short form is `i`.
+* `informat`: determines in which format the input is given. Short form is `f`.
+* `outformat`: The format in which the output is serialized. Short form is `o`.
+* `prefix`: The prefix, which the NIF implementation MUST use to create and parse URIs. Unused optional dummy parameter. Short form is `p`.
 * `language`: unused optional dummy parameter
 
 The service also accepts text sent as NIF document. The text of the `nif:isString` property (attached to the `nif:Context` document) will be used for processing.
