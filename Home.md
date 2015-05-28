@@ -12,6 +12,8 @@
 
 [Server Infrastructure](https://github.com/freme-project/technical-discussion/wiki/Server-Infrastructure) lists information about the FREME servers and the services installed on these servers.
 
+[Release Howto](https://github.com/freme-project/technical-discussion/wiki/Release-Howto) explains how to do and what happens during a release.
+
 # Management
 
 [Future Feature List](https://github.com/freme-project/technical-discussion/wiki/Future-Features-List) collects features that will be integrated in FREME in one of the next versions.
