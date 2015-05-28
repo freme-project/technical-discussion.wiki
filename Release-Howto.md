@@ -1,6 +1,6 @@
 # Release of a single project
 
-## Normal release
+## Normal release (except Broker)
 
 To release a single project (in this example conversion services), you open up the command line and
 
@@ -30,4 +30,13 @@ To release the Broker you have to open Broker's pom.xml and take a look at the d
 
 # Full release
 
-To perform a full release you release one by one all projects that have code changes since the last release. It is important that you release the broker at last.
+To perform a full release you release one by one all projects that have code changes since the last release. It is important that you release the broker at last. When you released all projects you have to perform several other setps
+
+## Install FREME on freme-live
+
+* checkout the release tag
+* perform mvn:package
+* upload distribution to freme-live
+* stop freme, replace freme, start freme
+
+## Update API documentation on freme-live
