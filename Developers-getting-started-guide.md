@@ -27,17 +27,26 @@ We have a private maven repository. You need to provide username and password fo
 
 Now you can git clone any of the Git repositories. Maven will automatically download FREME dependencies from the maven repository. When you push a change to GitHub master branch then the Jenkins server will automatically create a new maven artifact and upload that artifact to Jenkins. So the maven repository always reflects the state of the master branches in the repositories.
 
-# Create executable jar
+# Create FREME distribution
 ```
 git clone https://github.com/freme-project/Broker.git
 cd Broker
 mvn package
 ```
-This creates a jar Broker-***.jar in the folder target/, where *** is the version number.
+This creates the FREME distribution.
 
 # Start server
+
+## Linux / Mac
 ```
 cd target
-java -jar Broker-0.0.1-SNAPSHOT.jar
+chmod +x bin/start_local.sh
+bin/start_local.sh
 ````
+
+## Windows
+Open target folder in command line
+```
+java -cp "./*:conf" org.springframework.boot.loader.JarLauncher
+```
 This starts freme on http://localhost:8080
