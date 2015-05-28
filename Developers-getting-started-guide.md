@@ -58,4 +58,4 @@ This starts freme on http://localhost:8080
 
 # Create execution environment in IDE
 
-When you want to start the broker in your favourite IDE you create an execution environment that uses the main class `eu.freme.broker.Broker`
+When you want to start the broker in your favourite IDE you create an execution environment that uses the main class `eu.freme.broker.Broker` or `org.springframework.boot.loader.JarLauncher`
