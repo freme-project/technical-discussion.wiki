@@ -106,3 +106,16 @@ Following set of parameters are supported:
         ?museum geo:geometry ?museumgeo .
         FILTER (<bif:st_intersects>(?museumgeo, ?citygeo, 10))
     } LIMIT 10
+
+**Template id**: 2
+
+**Description:** enriches named entities in the input document with a list of events close to that entity. The template is executed for every named entity in the input document.
+##### SPARQL endpoint http://live.dbpedia.org/sparql
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+    CONSTRUCT {
+        ?event <http://dbpedia.org/ontology/place> <@@@entity_uri@@@> .
+    }
+    WHERE {
+        ?event rdf:type <http://dbpedia.org/ontology/Event> .
+        ?event <http://dbpedia.org/ontology/place> <@@@entity_uri@@@> .
+    } LIMIT 10
