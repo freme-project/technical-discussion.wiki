@@ -52,10 +52,10 @@ bin/start_local.sh
 ## Windows / Mac
 Open distribution folder in command line
 ```
-java -cp "./*:conf" org.springframework.boot.loader.JarLauncher
+java -cp "./*:conf" eu.freme.broker.Broker
 ```
 This starts freme on http://localhost:8080
 
 # Create execution environment in IDE
 
-When you want to start the broker in your favourite IDE you create an execution environment that uses the main class `org.springframework.boot.loader.JarLauncher`
+When you want to start the broker in your favourite IDE you create an execution environment that uses the main class `eu.freme.broker.Broker`
