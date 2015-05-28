@@ -7,7 +7,7 @@ To release a single project (in this example conversion services), you open up t
 ```
 git clone https://github.com/freme-project/ConversionServices.git
 cd ConversionServices
-mvn release:prepare   # you can answer all questions with default values
+mvn release:prepare   # you can usually answer all questions with default values
 mvn release:perform
 ```
 
@@ -17,7 +17,7 @@ This will
 * Build the release artifact and push it to our [maven release repository](http://rv1443.1blu.de/nexus/content/repositories/releases/)
 * Increment the version number again to the next SNAPSHOT version (e.g. to 0.6-SNAPSHOT)
 * Push the new pom.xml to GitHub master branch
-* Build a SNAPSHOT artifact and push the new version to [maven snapshot repository](http://rv1443.1blu.de/nexus/content/repositories/releases/)
+* Build a SNAPSHOT artifact and push it to [maven snapshot repository](http://rv1443.1blu.de/nexus/content/repositories/releases/)
 
 Hints
 * Please make sure that your working copy is up to date before performing the release and that you have no uncommited changes in your working copy. In the example above this is achieved via git clone. A git pull followed by a git status (which shows a clean working copy without changes) should do the same.
