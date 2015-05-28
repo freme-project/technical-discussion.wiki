@@ -22,8 +22,17 @@ FREME distributions are available at http://rv1443.1blu.de/freme-distributions/ 
 
 ## Services
 
-### FREME API
-http://rv1460.1blu.de:8080/
+### FREME API current version
+
+http://rv1460.1blu.de/current
+
+### FREME API all versions
+
+http://rv1460.1blu.de/0.1
+
+### Documentation
+
+http://rv1460.1blu.de/doc/0.1
 
 # SSH access
 
