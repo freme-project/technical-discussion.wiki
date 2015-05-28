@@ -38,6 +38,15 @@ To perform a full release you release one by one all projects that have code cha
 * checkout the release tag
 * perform mvn:package
 * upload distribution to freme-live
-* stop freme, replace freme, start freme
+* ensure the distribution is located on http://rv1443.1blu.de/freme-distributions/. This should work automatically. If not then manually upload it to rv1443.1blu.de:/var/www/html/freme-distributions/
+* install new freme in /opt/freme 
+* update the server port in config/application.properties. The port of 0.1 is 8000, 0.2 8001, ...
+* add a new line to crontab so the new version is started when the server is rebooted. reboot the server to verfiy this is working.
+* update apache proxy redirects in /etc/apache2/sites-available/000-default.conf
+    * create a new redirect for the new version. It consists of two lines, one for ProxyPass and one more for ProxyPassReverse
+    * update the /current proxy redirect to the new version
 
 ## Update API documentation on freme-live
+
+Documentation is located on /doc/0.1 (for version 0.1). This folder is located in the server under /var/www/html/doc/0.1
+
