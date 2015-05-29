@@ -6,11 +6,11 @@
 
 | Service        | URL | Comments  |
 | ------------- |:------------:| -----:|
-| Jenkins      | http://rv1443.1blu.de:8082 | login with GitHub credentials |
-| FREME downloadable distributions | http://rv1443.1blu.de/freme-distributions/ | username / password is freme / 7oc.B2#0 |
-| Maven repository - Web UI  | http://rv1443.1blu.de/nexus|  username / password: freme-nexus / j$pN.aig |
-| FREME maven snapshot repository | http://rv1443.1blu.de/nexus/content/repositories/snapshots/  | Credentials same as Maven repository - Web UI |
-| FREME maven release repository | http://rv1443.1blu.de/nexus/content/repositories/releases/ | Credentials same as Maven repository - Web UI |
+| Jenkins      | [click](http://rv1443.1blu.de:8082) | login with GitHub credentials |
+| FREME downloadable distributions | [click](http://rv1443.1blu.de/freme-distributions/) | username / password is freme / 7oc.B2#0 |
+| Maven repository - Web UI  | [click](http://rv1443.1blu.de/nexus)|  username / password: freme-nexus / j$pN.aig |
+| FREME maven snapshot repository | [click](http://rv1443.1blu.de/nexus/content/repositories/snapshots/)  | Credentials same as Maven repository - Web UI |
+| FREME maven release repository | [click](http://rv1443.1blu.de/nexus/content/repositories/releases/) | Credentials same as Maven repository - Web UI |
 
 # Live server
 * url: http://rv1460.1blu.de
