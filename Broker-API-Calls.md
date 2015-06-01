@@ -35,7 +35,7 @@ The following header values are used by all FREME e-Services
 
 # Tilde e-Translation
 
-Tilde e-Translate has endpoint http://rv1460.1blu.de:8080/e-translation/tilde.
+Tilde e-Translate has endpoint http://api-dev.freme-project.eu/current/e-translation/tilde.
 Parameters can be submitted via URL or via form-data post body:
 * client-id: temporary until tilde has finished the new api
 * translation-system-id: temporary until tilde has finished the new api. Check [here](https://services.tilde.com/translationsystems) for a list of available translation systems.
@@ -43,10 +43,10 @@ Parameters can be submitted via URL or via form-data post body:
 * target-lang: target language, e.g. "de" or "en". This control right now only the annotation in NIF. The target language for translation is currently controlled by translation-system-id
 * domain: unused optional dummy parameter
 
-Example call for local broker: POST http://rv1460.1blu.de:8080/e-translation/tilde?input=hello+world&informat=text&client-id=u-bd13faca-b816-4085-95d5-05373d695ab7&source-lang=en&target-lang=de&translation-system-id=smt-76cd2e73-05c6-4d51-b02f-4fc9c4d40813
+Example call for local broker: POST http://api-dev.freme-project.eu/current/e-translation/tilde?input=hello+world&informat=text&client-id=u-bd13faca-b816-4085-95d5-05373d695ab7&source-lang=en&target-lang=de&translation-system-id=smt-76cd2e73-05c6-4d51-b02f-4fc9c4d40813
 
 # e-Entity
-The service has base URI `http://rv1460.1blu.de:8080/e-entity/{engine-name}` and it can currently process only English texts. It supports GET and POST requests.
+The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}` and it can currently process only English texts. It supports GET and POST requests.
 
 #### Parameters
 
@@ -66,15 +66,15 @@ The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotli
 
 #### Examples:
 
-    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: text/turtle"
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: text/turtle"
 
-    curl -v "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: application/json+ld"
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: application/json+ld"
 
-    curl -X POST -d @../src/main/resources/data/data.ttl "http://rv1460.1blu.de:8080/e-entity/dbpedia-spotlight/?confidence=0.3" -H "Content-Type: text/turtle" -H "Accept: text/turtle"
+    curl -X POST -d @../src/main/resources/data/data.ttl "http://api-dev.freme-project.eu/current/e-entity/dbpedia-spotlight/?confidence=0.3" -H "Content-Type: text/turtle" -H "Accept: text/turtle"
 
 # e-Link
 
-The service has base URI `http://rv1460.1blu.de:8080/e-link/{engine-name}`. It receives NIF document (with annotated entities) and performs enrichment with pre-defined templates.
+The service has base URI `http://api-dev.freme-project.eu/current/e-link/{engine-name}`. It receives NIF document (with annotated entities) and performs enrichment with pre-defined templates.
 
 Following set of parameters are supported:
 
@@ -86,7 +86,7 @@ Following set of parameters are supported:
 
 #### Examples:
 
-`curl -X POST -d @data.ttl "http://rv1460.1blu.de:8080/e-link/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle" `
+`curl -X POST -d @data.ttl "http://api-dev.freme-project.eu/current/e-link/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle" `
 
 #### Available templates:
 **Template id**: 1
