@@ -14,6 +14,7 @@ This list of features is not complete and some entries are not valid.
 * Add support for RDF formats N3, NTRIPLES, RDFXML
 * Support more charsets than only UTF-8
 * Read input data from URI / support NIF parameter informat
+* Filter that filters NIF debug / log triples out of the response. 
 
 # Server / Development Infrastructure
 
