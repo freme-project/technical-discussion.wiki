@@ -15,6 +15,7 @@ This list of features is not complete and some entries are not valid.
 * Support more charsets than only UTF-8
 * Read input data from URI / support NIF parameter informat
 * Filter that filters NIF debug / log triples out of the response. 
+* Paging to split large NIF http responses in multiple pages
 
 # Server / Development Infrastructure
 
