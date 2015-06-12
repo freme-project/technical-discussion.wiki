@@ -119,3 +119,34 @@ Following set of parameters are supported:
         ?event rdf:type <http://dbpedia.org/ontology/Event> .
         ?event <http://dbpedia.org/ontology/place> <@@@entity_uri@@@> .
     } LIMIT 10
+
+# e-Publishing
+```
+{
+  "titles":["Alice in Utopia","Alice in Europe"],
+  "authors":["Joske Vermeulen", "Nick Borth"],
+  "illustrators":["Frans Vervaacke", "John Riplosh"],
+  "creators":["Joske Vermeulen", "Nick Borth"],
+  "subjects":["alice", "rabbit"],
+  "coverImage":"cover.jpeg",
+  "language":"en",
+  "source":"",
+  "type":"",
+  "description":"This is the story about Alice in wonderland, involving a rabbit etc.",
+  "rights":"",
+  "identifier":{
+    "scheme":"",
+    "value":"urn:1235-568-2235"
+  },
+  "tableOfContents":[
+    {
+      "title":"Chapter 1",
+      "resource":"01.xhtml"
+    },
+    {
+      "title":"Chapter 2",
+      "resource":"02.xhtml"
+    }
+  ]
+}
+```
