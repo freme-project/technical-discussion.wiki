@@ -127,8 +127,19 @@ Following set of parameters are supported:
 Following set of parameters are supported:
 
 - 'htmlZip': the zip file containing the html-files (and additional files)
-- 'metadata': the metadata to build the EPUB. An example can be found below.
-
+- 'metadata': the metadata to build the EPUB.
+ - titles: a list of Strings where each String represents one title
+ - authors: a list of Strings where each String represents one author
+ - illustrators: a list of Strings where each String represents one illustrator
+ - creators: a list of Strings where each String represents one creator
+ - subjects: a list of Strings where each String represents one subject
+ - coverImage: the location of the cover image inside the zip file
+ - language: the language of the content (e.g., 'en')
+ - source: the original source of the content
+ - description: the description of the EPUB
+ - rights: the rights applicable to the EPUB
+ - identifier: the identifier is represented by 'value', 'scheme' is optional and represents the used scheme corresponding with the value.
+ - tableOfContents: it is an ordered list of the chapters/sections in the EPUB. For each you provide the title and the corresponding HTML file (= resource). If no tableOfContents is provided, the service will do a best effort at creating one.
 
 #### Examples
 
@@ -142,7 +153,6 @@ Following set of parameters are supported:
   "coverImage":"cover.jpeg",
   "language":"en",
   "source":"",
-  "type":"",
   "description":"This is the story about Alice in wonderland, involving a rabbit etc.",
   "rights":"",
   "identifier":{
