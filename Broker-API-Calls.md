@@ -122,6 +122,8 @@ Following set of parameters are supported:
 
 # e-Publishing
 
+## Creating an EPUB file based on HTML, CSS, JS, pictures, audio and video files.
+
 #### Parameters
 
 Following set of parameters are supported:
