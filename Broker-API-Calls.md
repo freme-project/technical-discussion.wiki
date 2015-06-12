@@ -129,7 +129,7 @@ Following set of parameters are supported:
 Following set of parameters are supported:
 
 - 'htmlZip': the zip file containing the html-files (and additional files)
-- 'metadata': the metadata to build the EPUB.
+- 'metadata': the metadata (JSON) to build the EPUB.
  - titles: a list of Strings where each String represents one title
  - authors: a list of Strings where each String represents one author
  - illustrators: a list of Strings where each String represents one illustrator
