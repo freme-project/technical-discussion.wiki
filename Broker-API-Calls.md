@@ -121,6 +121,17 @@ Following set of parameters are supported:
     } LIMIT 10
 
 # e-Publishing
+
+#### Parameters
+
+Following set of parameters are supported:
+
+- 'htmlZip': the zip file containing the html-files (and additional files)
+- 'metadata': the metadata to build the EPUB. An example can be found below.
+
+
+#### Examples
+
 ```
 {
   "titles":["Alice in Utopia","Alice in Europe"],
