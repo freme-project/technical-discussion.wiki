@@ -141,7 +141,7 @@ Following set of parameters are supported:
  - description: the description of the EPUB
  - rights: the rights applicable to the EPUB
  - identifier: the identifier is represented by 'value', 'scheme' is optional and represents the used scheme corresponding with the value.
- - tableOfContents: it is an ordered list of the chapters/sections in the EPUB. For each you provide the title and the corresponding HTML file (= resource). If no tableOfContents is provided, the service will do a best effort at creating one.
+ - tableOfContents: it is an ordered list of the chapters/sections in the EPUB. For each you provide the title and the corresponding HTML file (= resource). If no tableOfContents is provided, the service will do a best effort at creating one. However, when no (x)html file is found in the root of the zip, the service will return an invalid EPUB.
 
 #### Examples
 
