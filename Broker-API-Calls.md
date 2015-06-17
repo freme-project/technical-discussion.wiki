@@ -143,6 +143,8 @@ Following set of parameters are supported:
  - identifier: the identifier is represented by 'value', 'scheme' is optional and represents the used scheme corresponding with the value.
  - tableOfContents: it is an ordered list of the chapters/sections in the EPUB. For each you provide the title and the corresponding HTML file (= resource). If no tableOfContents is provided, the service will do a best effort at creating one. However, when no (x)html file is found in the root of the zip, the service will return an invalid EPUB.
 
+More information about the different parameters of the `metadata` parameter can be found [here](http://www.idpf.org/epub/30/spec/epub30-publications.html#sec-package-def).
+
 #### Examples
 
 ##### Metadata JSON
