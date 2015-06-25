@@ -24,7 +24,7 @@ The following header values are used by all FREME e-Services
 * Accept
     * possible values
         * text/turtle (default)
-        * application/json-üd
+        * application/json-ld
     * When parameter outformat is set then the Accept header is not used by FREME api
 * Content-Type
     * possible values
