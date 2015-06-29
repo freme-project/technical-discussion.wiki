@@ -1,3 +1,10 @@
+* [General](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#general)
+* [e-Translation](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#tilde-e-translation)
+* [e-Entity]https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#e-entity)
+* [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#e-link)
+* [e-Publishing](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#e-publishing)
+* [e-Terminology](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#tilde-e-terminology)
+
 # General
 
 This section defines the default parameter set for all FREME e-Services. The parameters have a long and a short form. If both are set, the long form overrides the short form. The API follows the most important points from [NIF API specifications](http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html). All FREME api endpoints accept only HTTP POST requests.
