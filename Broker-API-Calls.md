@@ -189,3 +189,12 @@ More information about the different parameters of the `metadata` parameter can 
 All can be found [here](https://drive.google.com/drive/folders/0B_Fh3PcCczdRb3pQaEhNODRRcU0/0B8CeKhHCOSqUfi1SdkMwYzE0YlJWT053c00wV1J3RDhldjExYWh1Y2VhSENjaXdrWW5oa28/0B8CeKhHCOSqUflV2Y2V1YjBHWnYyekRJTm5qdkI4N2dyZHdFa2pGR0R0RFRoa2ZEZ0U3N0k/0B8CeKhHCOSqUfk5oSDZMMDNBNmMta1B0V0t0SDI2dzg2aG9DTllGdkxNRDNRWGF4TlpEclE?ltmpl=drive).
 - [Alice in Wonderland](https://drive.google.com/open?id=0B-qMtkPK-unYbVROT1J2TTRycDg&authuser=0) (basic xhtml)
 - [A Shared Culture](https://drive.google.com/open?id=0B-qMtkPK-unYdWlHTWMyS2VaV28&authuser=0) (xhtml + audio + video)
+
+# Tilde e-Terminology
+
+Annotate text with terminology information using Tilde Terminology service.
+
+Parameters
+
+* sourceLang (e.g. "en")
+* targetLang (e.g. "de")
