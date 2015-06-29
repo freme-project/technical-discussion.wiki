@@ -1,9 +1,9 @@
-* [General](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#general)
-* [e-Translation](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#tilde-e-translation)
-* [e-Entity]https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#e-entity)
-* [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#e-link)
-* [e-Publishing](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#e-publishing)
-* [e-Terminology](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Call#tilde-e-terminology)
+* [General](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#general)
+* [e-Translation](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-translation)
+* [e-Entity](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-entity)
+* [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-link)
+* [e-Publishing](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-publishing)
+* [e-Terminology](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-terminology)
 
 # General
 
