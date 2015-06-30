@@ -52,13 +52,11 @@ Example call for local broker: POST http://api-dev.freme-project.eu/current/e-tr
 
 # e-Entity
 The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}. It supports GET and POST requests.
+
 The service offers two endpoints:
 
-- `http://api-dev.freme-project.eu/current/e-entity/{engine-name}/documents/ - for performing entity recognition and linking.
-
-- `http://api-dev.freme-project.eu/current/e-entity/{engine-name}/datasets/ - for performing entity recognition and linking.
-
-TODO - to be better described
+### Entity recognition and linking resource
+http://api-dev.freme-project.eu/current/e-entity/{engine-name}/documents/ - for performing entity recognition and linking.
 
 #### Parameters
 
@@ -72,11 +70,47 @@ Following set of parameters are supported:
 
 The service also accepts text sent as NIF document. The text of the `nif:isString` property (attached to the `nif:Context` document) will be used for processing.
 
-The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotlight`). The specific parameters of the DBpedia Spotlight are as follows:
+The API currently supports two engines for entity recognition and linking. The DBpedia Spotlight implementation (`dbpedia-spotlight`) and FREME NER (`freme-ner`).
+
+The specific parameters of the DBpedia Spotlight are as follows:
 
 * `confidence`: specific parameter for the DBpedia Spotlight NER system. It is an optional parameter with default value set to 0.3.
 
 * `dataset`: specific parameter for the FREME NER system. It is a mandatory parameter which indicates the dataset used for entity linking.
+
+The specific parameters for the FREME NER are described bellow
+
+### Datasets manipulation resource
+http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}
+
+This resource is used to create, update and list all datasets. 
+
+#### Parameters
+
+Following set of parameters are supported:
+
+* `name`: proposed dataset name. It can be considered as ID for the dataset.
+* `language`: language of the labels. The parameter is optional. If the parameter is not specified, all labels without language tag will be used while performing linking.
+* `format`: RDF serialization format of the dataset.
+
+#### Submit/create a dataset
+To create a dataset use the POST method, set the `name` and `language` parameter, and submit the dataset in SKOS format which includes prefLabel and altLabel properties.
+
+`POST http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}`
+
+#### List all available datasets
+Lists all available datasets available for entity linking.
+
+`GET http://api-dev.freme-project.eu/current/e-entity/{engine-name}/datasets/`
+
+#### Update a dataset
+Update a dataset with new data.
+
+`PUT http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}`
+
+
+***
+
 
 #### Examples for DBpedia Spotlight:
 
@@ -88,9 +122,14 @@ The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotli
 
 #### Examples for FREME NER:
 
-    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=dbpedia&input=This+is+Germany." -H "Accept: text/turtle"
+Submit a dataset which will be used for entity linking.
+
+    curl -v -X POST "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets?language=en&name=dbpedia" -d @dataset.ttl
+
+Perform entity recognition and linking with a specified dataset.
 
     curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=dbpedia&input=This+is+Germany." -H "Accept: text/turtle"
+
 
 
 # e-Link
