@@ -51,7 +51,14 @@ Parameters can be submitted via URL or via form-data post body. A list of availa
 Example call for local broker: POST http://api-dev.freme-project.eu/current/e-translation/tilde?input=hello+world&informat=text&source-lang=en&target-lang=de
 
 # e-Entity
-The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}` and it can currently process only English texts. It supports GET and POST requests.
+The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}. It supports GET and POST requests.
+The service offers two endpoints:
+
+- `http://api-dev.freme-project.eu/current/e-entity/{engine-name}/documents/ - for performing entity recognition and linking.
+
+- `http://api-dev.freme-project.eu/current/e-entity/{engine-name}/datasets/ - for performing entity recognition and linking.
+
+TODO - to be better described
 
 #### Parameters
 
@@ -61,7 +68,7 @@ Following set of parameters are supported:
 * `informat`: determines in which format the input is given. Short form is `f`.
 * `outformat`: The format in which the output is serialized. Short form is `o`.
 * `prefix`: The prefix, which the NIF implementation MUST use to create and parse URIs. Unused optional dummy parameter. Short form is `p`.
-* `language`: unused optional dummy parameter
+* `language`: en/de/nl/fr (according to the supported languages by NER engine)
 
 The service also accepts text sent as NIF document. The text of the `nif:isString` property (attached to the `nif:Context` document) will be used for processing.
 
@@ -69,13 +76,22 @@ The API currently supports the DBpedia Spotlight implementation (`dbpedia-spotli
 
 * `confidence`: specific parameter for the DBpedia Spotlight NER system. It is an optional parameter with default value set to 0.3.
 
-#### Examples:
+* `dataset`: specific parameter for the FREME NER system. It is a mandatory parameter which indicates the dataset used for entity linking.
+
+#### Examples for DBpedia Spotlight:
 
     curl -v "http://api-dev.freme-project.eu/current/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: text/turtle"
 
     curl -v "http://api-dev.freme-project.eu/current/e-entity/dbpedia-spotlight?confidence=0.3&informat=text&input=This+is+Germany." -H "Accept: application/json+ld"
 
     curl -X POST -d @../src/main/resources/data/data.ttl "http://api-dev.freme-project.eu/current/e-entity/dbpedia-spotlight/?confidence=0.3" -H "Content-Type: text/turtle" -H "Accept: text/turtle"
+
+#### Examples for FREME NER:
+
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=dbpedia&input=This+is+Germany." -H "Accept: text/turtle"
+
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=dbpedia&input=This+is+Germany." -H "Accept: text/turtle"
+
 
 # e-Link
 
