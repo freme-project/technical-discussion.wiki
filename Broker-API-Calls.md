@@ -80,9 +80,9 @@ The specific parameters of the DBpedia Spotlight are as follows:
 
 * `confidence`: specific parameter for the DBpedia Spotlight NER system. It is an optional parameter with default value set to 0.3.
 
-* `dataset`: specific parameter for the FREME NER system. It is a mandatory parameter which indicates the dataset used for entity linking.
+The specific parameters of the DBpedia Spotlight are as follows:
 
-The specific parameters for the FREME NER are described bellow
+* `dataset`: specific parameter for the FREME NER system. It is a mandatory parameter which indicates the dataset used for entity linking.
 
 ### Datasets manipulation resource
 http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}
