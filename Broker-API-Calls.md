@@ -361,6 +361,23 @@ Example:
         FILTER (?year > "1700")
     } LIMIT 5
 
+**Template id**: 6
+
+**Description:** enriches named entities in the input document with a list of events close to that entity. This is a template with a user defined parameter `event_type`, so when calling the endpoint the `event_type` parameter should be specified.
+
+    curl -v -X POST -d @test-for-template-6.ttl "http://localhost:8080/e-link/documents/?outformat=turtle&templateid=6&event_type=SocietalEvent" -H "Content-Type: text/turtle"
+
+##### SPARQL endpoint http://dbpedia.org/sparql
+
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+    CONSTRUCT {
+        ?event <http://dbpedia.org/ontology/place> <http://dbpedia.org/resource/Berlin> .
+    }
+    WHERE {
+        ?event rdf:type <http://dbpedia.org/ontology/@@@event_type@@@> .
+        ?event <http://dbpedia.org/ontology/place> ?o .
+    } LIMIT 10
+
 # e-Publishing
 
 ## Creating an EPUB file based on HTML, CSS, JS, pictures, audio and video files.
