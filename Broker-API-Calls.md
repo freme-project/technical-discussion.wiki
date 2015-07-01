@@ -62,6 +62,8 @@ The service offers two endpoint resources:
 ### Entity recognition and linking resource
 http://api-dev.freme-project.eu/current/e-entity/{engine-name}/documents/ - for performing entity recognition and linking.
 
+Usage: `POST` on http://api-dev.freme-project.eu/current/e-entity/{engine-name}/documents/
+
 #### Parameters
 
 Following set of parameters are supported:
