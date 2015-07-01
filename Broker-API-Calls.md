@@ -134,7 +134,33 @@ Perform entity recognition and linking with a specified dataset.
 
 # e-Link
 
-The service has base URI `http://api-dev.freme-project.eu/current/e-link/{engine-name}`. It receives NIF document (with annotated entities) and performs enrichment with pre-defined templates.
+The service has base URI `http://api-dev.freme-project.eu/current/e-link/`. Its core functionality is that it accepts NIF document (with annotated entities) and performs enrichment with pre-defined templates.
+
+The e-Link service defines two endpoints: 1) enrichment and 2) manipulation with templates.
+
+## Template in JSON
+    {
+        "templateId":"1",
+        "query":"here goes the CONSTRUCT SPARQL query",
+        "endpoint":"here goes the SPARQL endpoint. E.g., http://dbpedia.org/sparql/"
+    }
+## Template in Turtle
+    <http://www.freme-project.eu/data/templates/1>
+        a       <http://www.freme-project.eu/ns#Template> ;
+        <http://www.freme-project.eu/ns#templateId>
+                "1" ;
+        <http://www.freme-project.eu/ns#endpoint>
+                "here goes the SPARQL endpoint. E.g., http://dbpedia.org/sparql/" ;
+        <http://www.freme-project.eu/ns#query>
+                "here goes the CONSTRUCT SPARQL query" .
+
+Note: when submitting template for creation, there is no need to specify its ID.
+
+## Enrichment endpoint
+
+URI http://api-dev.freme-project.eu/current/e-link/enrich/
+
+Usage: `POST` on http://api-dev.freme-project.eu/current/e-link/enrich/
 
 Following set of parameters are supported:
 
@@ -144,9 +170,92 @@ Following set of parameters are supported:
 
 `Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
 
-#### Examples:
+**User defined params** feature: The templates contain "fields" marked between three at-signs @@@field-name@@@. If a user, while calling the enrichment endpoint specifies an "unknown" parameter (not from the list above), then the values of that "unknown" parameters will be used to replace with the corresponding "field" in the query template.
 
-`curl -X POST -d @data.ttl "http://api-dev.freme-project.eu/current/e-link/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle" `
+Example:
+
+    curl -X POST -d @data.ttl "http://api-dev.freme-project.eu/current/e-link/enrich?outformat=turtle&templateid=1" -H "Content-Type: text/turtle"
+
+## Templates manipulation endpoint
+
+URI http://api-dev.freme-project.eu/current/e-link/templates/{template-id}
+
+### Create template
+
+Creates an enrichment template.
+
+Usage: `POST` on http://api-dev.freme-project.eu/current/e-link/templates/
+
+Supported parameters:
+
+* `informat`: specifies in what format the template is sent. In addition to the supported formats by the broker, JSON is also supported.
+* `outformat`: specifies in what format the created template should be returned. In addition to the supported formats by the broker, JSON is also supported.
+
+`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
+
+Example:
+
+    curl -X POST -d @template.json "http://api-dev.freme-project.eu/current/e-link/templates/" -H "Content-Type: application/json" -H "Accept: application/json" -v
+
+### Update template
+
+Updates an enrichment template with specified id. The new data is submitted as body of a PUT request.
+
+Usage: `PUT` on http://api-dev.freme-project.eu/current/e-link/templates/{template-id}
+
+Supported parameters:
+
+* `outformat`: specifies in what format the created template should be returned. In addition to the supported formats by the broker, JSON is also supported.
+
+`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
+
+Example:
+
+    curl -X PUT -d @template.json "http://api-dev.freme-project.eu/current/e-link/templates/5" -H "Content-Type: application/json" -H "Accept: application/json" -v
+
+### Remove template
+
+Removes a template with specified id.
+Usage: `DELETE` on http://api-dev.freme-project.eu/current/e-link/templates/{template-id}
+
+Upon successful removal status code `204 No Content` is returned.
+
+Example:
+    curl -v -X DELETE "http://api-dev.freme-project.eu/current/e-link/templates/5"
+
+### List all available templates
+
+Returns list of all templates in a specified format.
+
+Usage: `GET` on http://api-dev.freme-project.eu/current/e-link/templates/
+
+Supported parameters:
+
+* `outformat`: specifies in what format the templates should be returned. In addition to the supported formats by the broker, JSON is also supported.
+
+`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` 
+
+Example:
+
+    curl -v http://api-dev.freme-project.eu/current/e-link/templates/
+
+### Get one specific template
+
+Returns one specific template in a specified format.
+
+Usage: `GET` on http://api-dev.freme-project.eu/current/e-link/templates/{template-id}
+
+Supported parameters:
+
+* `outformat`: specifies in what format the templates should be returned. In addition to the supported formats by the broker, JSON is also supported.
+
+`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
+
+Example:
+
+    curl -v http://api-dev.freme-project.eu/current/e-link/templates/1
+
+#### Examples:
 
 #### Available templates:
 **Template id**: 1
