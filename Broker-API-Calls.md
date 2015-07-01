@@ -76,42 +76,50 @@ The service also accepts text sent as NIF document. The text of the `nif:isStrin
 
 The API currently supports two engines for entity recognition and linking. The DBpedia Spotlight implementation (`dbpedia-spotlight`) and FREME NER (`freme-ner`).
 
-The specific parameters of the DBpedia Spotlight are as follows:
+The specific parameters of the `DBpedia Spotlight` are as follows:
 
 * `confidence`: specific parameter for the DBpedia Spotlight NER system. It is an optional parameter with default value set to 0.3.
 
-The specific parameters of the DBpedia Spotlight are as follows:
+The specific parameters of the `FREME NER` are as follows:
 
-* `dataset`: specific parameter for the FREME NER system. It is a mandatory parameter which indicates the dataset used for entity linking.
+* `dataset`: a mandatory parameter which indicates the dataset used for entity linking.
 
 ### Datasets manipulation resource
-http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}
+This resource is used to submit (create), update and list all datasets which are used by the FREME NER system while performing entity linking.
 
-This resource is used to create, update and list all datasets. 
+URI http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}
 
 #### Parameters
 
 Following set of parameters are supported:
 
-* `name`: proposed dataset name. It can be considered as ID for the dataset.
-* `language`: language of the labels. The parameter is optional. If the parameter is not specified, all labels without language tag will be used while performing linking.
+* `name`: proposed dataset name. It can be considered as ID for the dataset. It should include only numbers, letters and should NOT include white spaces.
+* `language`: language of the labels in the dataset. The parameter is optional. If the parameter is not specified, all labels without language tag will be used while performing linking. At the moment only following languages are supported: `en/de/fr/es/it`.
 * `format`: RDF serialization format of the dataset.
 
 #### Submit/create a dataset
-To create a dataset use the POST method, set the `name` and `language` parameter, and submit the dataset in SKOS format which includes prefLabel and altLabel properties.
+To create a dataset use the POST method, set the `name` and `language` parameter, and submit the dataset in SKOS format which includes `prefLabel` and `altLabel` properties.
 
-`POST http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}`
+`POST http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/?name={dataset-name}&language={lang}`
+data: SKOS document
+
+Note: if a dataset with such name exist, a `409 Conflict` HTTP status code will be returned.
 
 #### List all available datasets
 Lists all available datasets available for entity linking.
 
-`GET http://api-dev.freme-project.eu/current/e-entity/{engine-name}/datasets/`
+`GET http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/`
+
+#### Get info about a specific dataset
+Lists all available datasets available for entity linking.
+
+`GET http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}`
 
 #### Update a dataset
 Update a dataset with new data.
 
-`PUT http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}`
-
+`PUT http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset-name}?language={lang}`
+data: SKOS document
 
 ***
 
