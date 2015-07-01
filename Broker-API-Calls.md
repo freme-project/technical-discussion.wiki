@@ -55,7 +55,7 @@ Parameters can be submitted via URL or via form-data post body. A list of availa
 Example call for local broker: POST http://api-dev.freme-project.eu/current/e-translation/tilde?input=hello+world&informat=text&source-lang=en&target-lang=de
 
 # e-Entity
-The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}. It supports GET and POST requests.
+The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}.
 
 The service offers two endpoint resources:
 
