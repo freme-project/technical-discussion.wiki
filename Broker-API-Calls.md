@@ -134,15 +134,19 @@ data: SKOS document
 
 #### Examples for FREME NER:
 
-Submit a dataset which will be used for entity linking.
+While playing with the examples for manipulation with the datasets you can use the [ONLD dataset](http://freme.aksw.org/datasets/ONLD-clean.nt).
 
-    curl -v -X POST "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets?language=en&name=dbpedia" -d @dataset.ttl
+Example 1. Submit a dataset which will be used for entity linking.
 
-Perform entity recognition and linking with a specified dataset.
+    curl -v -X POST "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets?language=en&name=mydataset" -d @dataset.ttl
 
-    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=dbpedia&input=This+is+Germany." -H "Accept: text/turtle"
+Example 2. Check the list of all available datasets which can be used for entity linking.
 
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets"
 
+Example 3. Perform entity recognition and linking with a specified dataset.
+
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=mydataset&input=This+is+Germany." -H "Accept: text/turtle"
 
 # e-Link
 
