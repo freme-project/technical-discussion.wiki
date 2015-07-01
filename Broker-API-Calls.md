@@ -1,9 +1,11 @@
 * [General](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#general)
 * [e-Translation](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-translation)
 * [e-Entity](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-entity)
+  * [Entity recognition and linking resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#Entity-recognition-and–linking-resource)
+  * [Datasets manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#Datasets-manipulation-resource)
 * [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-link)
-  * [Enrichment endpoint](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-enrichment-endpoint)
-  * [Templates manipulation endpoint](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#Templates-manipulation-endpoint)
+  * [Enrichment resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-enrichment-resource)
+  * [Templates manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#Templates-manipulation-resource)
 * [e-Publishing](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-publishing)
 * [e-Terminology](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-terminology)
 
@@ -55,7 +57,7 @@ Example call for local broker: POST http://api-dev.freme-project.eu/current/e-tr
 # e-Entity
 The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}. It supports GET and POST requests.
 
-The service offers two endpoints:
+The service offers two endpoint resources:
 
 ### Entity recognition and linking resource
 http://api-dev.freme-project.eu/current/e-entity/{engine-name}/documents/ - for performing entity recognition and linking.
@@ -158,7 +160,7 @@ The e-Link service defines two endpoints: 1) enrichment and 2) manipulation with
 
 Note: when submitting template for creation, there is no need to specify its ID.
 
-## Enrichment endpoint
+## Enrichment resource
 
 URI http://api-dev.freme-project.eu/current/e-link/enrich/
 
@@ -178,7 +180,7 @@ Example:
 
     curl -X POST -d @data.ttl "http://api-dev.freme-project.eu/current/e-link/enrich?outformat=turtle&templateid=1" -H "Content-Type: text/turtle"
 
-## Templates manipulation endpoint
+## Templates manipulation resource
 
 URI http://api-dev.freme-project.eu/current/e-link/templates/{template-id}
 
