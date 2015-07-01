@@ -343,6 +343,24 @@ Example:
         FILTER(bif:st_intersects(?sg, ?ag, 10))
     } LIMIT 10
 
+
+**Template id**: 5
+
+**Description:** Retrieve 5 18th century Europeana objects from a place (country).
+##### SPARQL endpoint http://europeana.ontotext.com/sparql
+
+    PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+    PREFIX ore: <http://www.openarchives.org/ore/terms/>
+    CONSTRUCT {
+        ?CHO edm:HasMet <@@@entity_uri@@@>
+    } WHERE {
+        ?EuropeanaObject  edm:year  ?year ;
+        edm:hasMet <@@@entity_uri@@@> . 
+        ?EuropeanaObject ore:proxyFor ?CHO .
+        FILTER (?year < "1800") 
+        FILTER (?year > "1700")
+    } LIMIT 5
+
 # e-Publishing
 
 ## Creating an EPUB file based on HTML, CSS, JS, pictures, audio and video files.
