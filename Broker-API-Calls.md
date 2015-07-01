@@ -308,6 +308,41 @@ Example:
         ?event <http://dbpedia.org/ontology/place> <@@@entity_uri@@@> .
     } LIMIT 10
 
+**Template id**: 3
+
+**Description:** TODO
+
+##### SPARQL endpoint http://factforge.net/sparql
+    PREFIX geo-pos: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+    CONSTRUCT {
+        <@@@entity_uri@@@> geo-pos:lat ?long .
+        <@@@entity_uri@@@> geo-pos:lat ?lat .
+    }
+    WHERE {
+        <@@@entity_uri@@@/> geo-pos:lat ?lat .
+        <@@@entity_uri@@@/> geo-pos:long ?long .
+    }
+
+**Template id**: 4
+
+**Description:** TODO
+##### SPARQL endpoint http://linkedgeodata.org/vsnorql
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX ogc: <http://www.opengis.net/ont/geosparql#>
+    PREFIX geom: <http://geovocab.org/geometry#>
+    PREFIX lgdo: <http://linkedgeodata.org/ontology/>
+    CONSTRUCT {
+        ?s <http://xmlns.com/foaf/0.1/based_near> <@@@entity_uri@@@> .
+    } WHERE {
+        ?s
+            a lgdo:Bakery ;
+            geom:geometry [ ogc:asWKT ?sg ] .
+        ?a
+            owl:sameAs <@@@entity_uri@@@> ;
+            geom:geometry [ ogc:asWKT ?ag ] .
+        FILTER(bif:st_intersects(?sg, ?ag, 10))
+    } LIMIT 10
+
 # e-Publishing
 
 ## Creating an EPUB file based on HTML, CSS, JS, pictures, audio and video files.
