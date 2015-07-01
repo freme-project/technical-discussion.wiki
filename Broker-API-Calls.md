@@ -310,7 +310,7 @@ Example:
 
 **Template id**: 3
 
-**Description:** TODO
+**Description:** Enrich place with longitude and latitude coordinates fetched form the GeoKnow database.
 
 ##### SPARQL endpoint http://factforge.net/sparql
     PREFIX geo-pos: <http://www.w3.org/2003/01/geo/wgs84_pos#>
@@ -325,7 +325,7 @@ Example:
 
 **Template id**: 4
 
-**Description:** TODO
+**Description:** Retrieve all bakeries 10km close to a place.
 ##### SPARQL endpoint http://linkedgeodata.org/vsnorql
     PREFIX owl: <http://www.w3.org/2002/07/owl#>
     PREFIX ogc: <http://www.opengis.net/ont/geosparql#>
