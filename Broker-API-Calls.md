@@ -1,7 +1,7 @@
 * [General](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#general)
 * [e-Translation](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-translation)
 * [e-Entity](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-entity)
-  * [Entity recognition and linking resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#Entity-recognition-and–linking-resource)
+  * [Entity recognition and linking resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-entity-recognition-and-linking-resource)
   * [Datasets manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-datasets-manipulation-resource)
 * [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-link)
   * [Enrichment resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-enrichment-resource)
