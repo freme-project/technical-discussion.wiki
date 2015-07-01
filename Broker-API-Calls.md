@@ -70,7 +70,7 @@ Following set of parameters are supported:
 * `informat`: determines in which format the input is given. Short form is `f`.
 * `outformat`: The format in which the output is serialized. Short form is `o`.
 * `prefix`: The prefix, which the NIF implementation MUST use to create and parse URIs. Unused optional dummy parameter. Short form is `p`.
-* `language`: en/de/nl/fr (according to the supported languages by NER engine)
+* `language`: en/de/nl/fr/it/es (according to the supported languages by NER engine)
 
 The service also accepts text sent as NIF document. The text of the `nif:isString` property (attached to the `nif:Context` document) will be used for processing.
 
