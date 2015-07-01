@@ -5,7 +5,7 @@
   * [Datasets manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-datasets-manipulation-resource)
 * [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-link)
   * [Enrichment resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-enrichment-resource)
-  * [Templates manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#Templates-manipulation-resource)
+  * [Templates manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-templates-manipulation-resource)
 * [e-Publishing](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-publishing)
 * [e-Terminology](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-terminology)
 
