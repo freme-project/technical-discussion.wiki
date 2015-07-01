@@ -2,6 +2,7 @@
 * [e-Translation](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-translation)
 * [e-Entity](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-entity)
 * [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-link)
+  * [enrichment endpoint](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-enrichment-endpoint)
 * [e-Publishing](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-publishing)
 * [e-Terminology](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#tilde-e-terminology)
 
