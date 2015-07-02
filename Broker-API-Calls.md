@@ -405,7 +405,7 @@ Example:
     PREFIX bif: <http://www.openlinksw.com/schemas/bif#>
     
     CONSTRUCT {
-	?s <http://xmlns.com/foaf/0.1/based_near> <@@@entity_uri@@@> .
+        ?s <http://xmlns.com/foaf/0.1/based_near> <@@@entity_uri@@@> .
     } WHERE {
         ?s
             a lgdo:Bakery ;
