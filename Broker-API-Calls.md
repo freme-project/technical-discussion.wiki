@@ -352,6 +352,8 @@ Test query:
 
 **Template id**: 4
 
+**Dataset**: Linked Geo Data
+
 **Description:** Retrieve all bakeries 10km close to a place.
 ##### SPARQL endpoint http://linkedgeodata.org/vsnorql
     PREFIX owl: <http://www.w3.org/2002/07/owl#>
