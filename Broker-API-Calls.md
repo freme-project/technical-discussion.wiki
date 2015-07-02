@@ -3,6 +3,7 @@
 * [e-Entity](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-entity)
   * [Entity recognition and linking resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-entity-recognition-and-linking-resource)
   * [Datasets manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-datasets-manipulation-resource)
+  * [Examples of usage](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-examples)
 * [e-Link](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#e-link)
   * [Enrichment resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-enrichment-resource)
   * [Templates manipulation resource](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls#user-content-templates-manipulation-resource)
