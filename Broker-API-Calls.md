@@ -298,6 +298,13 @@ Example:
         FILTER (<bif:st_intersects>(?museumgeo, ?citygeo, 10))
     } LIMIT 10
 
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-1.ttl).
+
+Test query:
+
+    curl -v -X POST -d @test-for-template-1.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=1" -H "Content-Type: text/turtle"
+
+
 **Template id**: 2
 
 **Dataset**: DBpedia live
@@ -312,6 +319,12 @@ Example:
         ?event rdf:type <http://dbpedia.org/ontology/Event> .
         ?event <http://dbpedia.org/ontology/place> <@@@entity_uri@@@> .
     } LIMIT 10
+
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-2.ttl).
+
+Test query:
+
+    curl -v -X POST -d @test-for-template-2.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=2" -H "Content-Type: text/turtle"
 
 **Template id**: 3
 
@@ -329,6 +342,13 @@ Example:
         <@@@entity_uri@@@/> geo-pos:lat ?lat .
         <@@@entity_uri@@@/> geo-pos:long ?long .
     }
+
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-3.ttl).
+
+Test query:
+
+    curl -v -X POST -d @test-for-template-3.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=3" -H "Content-Type: text/turtle"
+
 
 **Template id**: 4
 
@@ -370,6 +390,14 @@ Example:
         FILTER (?year > "1700")
     } LIMIT 5
 
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-5.ttl).
+
+Test query:
+
+    curl -v -X POST -d @test-for-template-5.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=5" -H "Content-Type: text/turtle"
+
+Note: there is issue with the SPARQL endpoint.
+
 **Template id**: 6
 
 **Dataset**: DBpedia live
@@ -389,13 +417,11 @@ Example:
         ?event <http://dbpedia.org/ontology/place> ?o .
     } LIMIT 10
 
-Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-6.ttl)
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-6.ttl).
 
 Test query:
 
     curl -v -X POST -d @test-for-template-6.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=6&event_type=SocietalEvent" -H "Content-Type: text/turtle"
-
-
 
 **Template id**: 7
 
@@ -424,6 +450,14 @@ Test query:
             geom:geometry [ ogc:asWKT ?ag ] .
         FILTER(bif:st_intersects(?sg, ?ag, 10))
     } LIMIT 10
+
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-7.ttl).
+
+Test query:
+
+    curl -v -X POST -d @test-for-template-7.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=7" -H "Content-Type: text/turtle"
+
+Note: there is an issue with the SPARQL endpoint.
 
 # e-Publishing
 
