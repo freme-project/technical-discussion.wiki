@@ -388,6 +388,34 @@ Example:
         ?event <http://dbpedia.org/ontology/place> ?o .
     } LIMIT 10
 
+**Template id**: 7
+
+**Dataset**: Linked Geo Data
+
+**Description:** enriches a named entity of type place with a list of 10 bakaries in radius of 10km from the place.
+
+    curl -v -X POST -d @test-for-template-7.ttl "http://localhost:8080/e-link/documents/?outformat=turtle&templateid=7" -H "Content-Type: text/turtle"
+
+##### SPARQL endpoint http://linkedgeodata.org/vsnorql/
+
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX ogc: <http://www.opengis.net/ont/geosparql#>
+    PREFIX geom: <http://geovocab.org/geometry#>
+    PREFIX lgdo: <http://linkedgeodata.org/ontology/>
+    PREFIX bif: <http://www.openlinksw.com/schemas/bif#>
+    
+    CONSTRUCT {
+	?s <http://xmlns.com/foaf/0.1/based_near> <@@@entity_uri@@@> .
+    } WHERE {
+        ?s
+            a lgdo:Bakery ;
+            geom:geometry [ ogc:asWKT ?sg ] .
+        ?a
+            owl:sameAs <@@@entity_uri@@@> ;
+            geom:geometry [ ogc:asWKT ?ag ] .
+        FILTER(bif:st_intersects(?sg, ?ag, 10))
+    } LIMIT 10
+
 # e-Publishing
 
 ## Creating an EPUB file based on HTML, CSS, JS, pictures, audio and video files.
