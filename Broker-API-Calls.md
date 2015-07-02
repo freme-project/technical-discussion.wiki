@@ -252,7 +252,8 @@ Usage: `DELETE` on http://api-dev.freme-project.eu/current/e-link/templates/{tem
 Upon successful removal status code `204 No Content` is returned.
 
 Example:
-    curl -v -X DELETE "http://api-dev.freme-project.eu/current/e-link/templates/5"
+
+    curl -v -X DELETE "http://api-dev.freme-project.eu/current/e-link/templates/10"
 
 ### List all available templates
 
