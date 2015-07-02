@@ -279,6 +279,8 @@ Example:
 #### Available templates:
 **Template id**: 1
 
+**Dataset**: DBpedia
+
 **Description:** enriches named entities in the input document with a list of museums close to that entity. The template is executed for every named entity in the input document.
 ##### SPARQL endpoint http://dbpedia.org/sparql
     PREFIX dbpedia: <http://dbpedia.org/resource/>
@@ -297,6 +299,8 @@ Example:
 
 **Template id**: 2
 
+**Dataset**: DBpedia live
+
 **Description:** enriches named entities in the input document with a list of events close to that entity. The template is executed for every named entity in the input document.
 ##### SPARQL endpoint http://live.dbpedia.org/sparql
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
@@ -309,6 +313,8 @@ Example:
     } LIMIT 10
 
 **Template id**: 3
+
+**Dataset**: GeoKnow
 
 **Description:** Enrich place with longitude and latitude coordinates fetched form the GeoKnow database.
 
@@ -346,6 +352,8 @@ Example:
 
 **Template id**: 5
 
+**Dataset**: Europeana
+
 **Description:** Retrieve 5 18th century Europeana objects from a place (country).
 ##### SPARQL endpoint http://europeana.ontotext.com/sparql
 
@@ -363,11 +371,13 @@ Example:
 
 **Template id**: 6
 
+**Dataset**: DBpedia live
+
 **Description:** enriches named entities in the input document with a list of events close to that entity. This is a template with a user defined parameter `event_type`, so when calling the endpoint the `event_type` parameter should be specified.
 
     curl -v -X POST -d @test-for-template-6.ttl "http://localhost:8080/e-link/documents/?outformat=turtle&templateid=6&event_type=SocietalEvent" -H "Content-Type: text/turtle"
 
-##### SPARQL endpoint http://dbpedia.org/sparql
+##### SPARQL endpoint http://live.dbpedia.org/sparql
 
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
     CONSTRUCT {
