@@ -148,11 +148,11 @@ While playing with the examples for manipulation with the datasets you can use t
 
 Example 1. Submit a dataset which will be used for entity linking.
 
-    curl -v -X POST "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets?language=en&name=mydataset&informat=n-triples" -d @test1.nt
+    curl -vL -X POST "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets?language=en&name=mydataset&informat=n-triples" -d @test1.nt
 
 Example 2. Check the list of all available datasets which can be used for entity linking.
 
-    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets"
+    curl -vL "http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets"
 
 Example 3. Perform entity recognition and linking with a specified dataset.
 
