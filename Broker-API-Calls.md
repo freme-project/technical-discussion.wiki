@@ -164,7 +164,7 @@ Example 4. Perform **English** entity recognition and linking with a specified d
 
     curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner/documents?informat=turtle&language=en&dataset=mydataset" -H "Accept: text/turtle" -d @test-freme-ner.ttl -H "Content-Type:"
 
-Example 4. Perform **German** entity recognition and linking with a specified dataset **dbpedia** and text send as part of a NIF document.
+Example 5. Perform **German** entity recognition and linking with a specified dataset **dbpedia** and text send as part of a NIF document.
 
     curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner/documents?language=de&dataset=dbpedia" -H "Accept: text/turtle" -d @test-freme-ner-de.ttl -H "Content-Type: text/turtle"
 
