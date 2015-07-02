@@ -156,7 +156,7 @@ Example 2. Check the list of all available datasets which can be used for entity
 
 Example 3. Perform entity recognition and linking with a specified dataset and directly sent text.
 
-    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner/documents?&informat=text&language=en&dataset=mydataset&input=Milan+Dojchinovski+and+Nilesh+work+for+INFAI." -H "Accept: text/turtle"
+    curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner/documents?&informat=text&language=en&dataset=mydataset&input=Milan+Dojchinovski+and+Nilesh+are+working+for+INFAI." -H "Accept: text/turtle"
 
 Example 4. Perform entity recognition and linking with a specified dataset and text send as part of a NIF document.
 
