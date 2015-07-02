@@ -177,9 +177,9 @@ Note: when submitting template for creation, there is no need to specify its ID.
 
 ## Enrichment resource
 
-URI http://api-dev.freme-project.eu/current/e-link/enrich/
+URI http://api-dev.freme-project.eu/current/e-link/documents/
 
-Usage: `POST` on http://api-dev.freme-project.eu/current/e-link/enrich/
+Usage: `POST` on http://api-dev.freme-project.eu/current/e-link/documents/
 
 Following set of parameters are supported:
 
@@ -193,7 +193,7 @@ Following set of parameters are supported:
 
 Example:
 
-    curl -X POST -d @data.ttl "http://api-dev.freme-project.eu/current/e-link/enrich?outformat=turtle&templateid=1" -H "Content-Type: text/turtle"
+    curl -X POST -d @data.ttl "http://api-dev.freme-project.eu/current/e-link/documents?outformat=turtle&templateid=1" -H "Content-Type: text/turtle"
 
 ## Templates manipulation resource
 
