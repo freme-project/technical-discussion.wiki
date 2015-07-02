@@ -184,8 +184,8 @@ Usage: `POST` on http://api-dev.freme-project.eu/current/e-link/documents/
 Following set of parameters are supported:
 
 * `templateid`: the ID of the template to be used for enrichment
-* `informat`: specifies in what format the data sent for enrichment is
-* `outformat`: specifies in what format the enriched data should be returned
+* `informat`: specifies in what format the data sent for enrichment is. Short form is `f`.
+* `outformat`: specifies in what format the enriched data should be returned. Short form is `o`.
 
 `Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
 
@@ -207,8 +207,8 @@ Usage: `POST` on http://api-dev.freme-project.eu/current/e-link/templates/
 
 Supported parameters:
 
-* `informat`: specifies in what format the template is sent. In addition to the supported formats by the broker, JSON is also supported.
-* `outformat`: specifies in what format the created template should be returned. In addition to the supported formats by the broker, JSON is also supported.
+* `informat`: specifies in what format the template is sent. In addition to the supported formats by the broker, JSON is also supported. Short form is `f`.
+* `outformat`: specifies in what format the created template should be returned. In addition to the supported formats by the broker, JSON is also supported. Short form is `o`.
 
 `Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
 
@@ -224,7 +224,8 @@ Usage: `PUT` on http://api-dev.freme-project.eu/current/e-link/templates/{templa
 
 Supported parameters:
 
-* `outformat`: specifies in what format the created template should be returned. In addition to the supported formats by the broker, JSON is also supported.
+* `informat`: specifies in what format the template is sent. In addition to the supported formats by the broker, JSON is also supported. Short form is `f`.
+* `outformat`: specifies in what format the created template should be returned. In addition to the supported formats by the broker, JSON is also supported. Short form is `o`.
 
 `Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
 
@@ -250,9 +251,9 @@ Usage: `GET` on http://api-dev.freme-project.eu/current/e-link/templates/
 
 Supported parameters:
 
-* `outformat`: specifies in what format the templates should be returned. In addition to the supported formats by the broker, JSON is also supported.
+* `outformat`: specifies in what format the templates should be returned. In addition to the supported formats by the broker, JSON is also supported. Short form is `o`.
 
-`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` 
+`Accept` header is also considered and implemented. Note that the `outformat` parameter have higher priority then the `Accept`. 
 
 Example:
 
@@ -266,9 +267,9 @@ Usage: `GET` on http://api-dev.freme-project.eu/current/e-link/templates/{templa
 
 Supported parameters:
 
-* `outformat`: specifies in what format the templates should be returned. In addition to the supported formats by the broker, JSON is also supported.
+* `outformat`: specifies in what format the templates should be returned. In addition to the supported formats by the broker, JSON is also supported.  Short form is `o`.
 
-`Accept` and `Content-Type` headers are also considered and implemented. Note that the `informat` and `outformat` parameters have higher priority then the `Accept` and `Content-Type` headers.
+`Accept` header is also considered and implemented. Note that the `outformat` parameter have higher priority then the `Accept` header.
 
 Example:
 
