@@ -133,6 +133,7 @@ data: SKOS document
 
 ***
 
+### Examples:
 
 #### Examples for DBpedia Spotlight:
 
