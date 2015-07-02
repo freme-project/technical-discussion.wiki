@@ -389,6 +389,14 @@ Example:
         ?event <http://dbpedia.org/ontology/place> ?o .
     } LIMIT 10
 
+Example data for enrichment can be downloaded from [here](https://github.com/freme-project/e-Link/blob/master/src/main/resources/data/test-for-template-6.ttl)
+
+Test query:
+
+    curl -v -X POST -d @test-for-template-6.ttl "http://api-dev.freme-project.eu/current/e-link/documents/?outformat=turtle&templateid=6&event_type=SocietalEvent" -H "Content-Type: text/turtle"
+
+
+
 **Template id**: 7
 
 **Dataset**: Linked Geo Data
