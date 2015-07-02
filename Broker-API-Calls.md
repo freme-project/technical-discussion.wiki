@@ -146,7 +146,7 @@ data: SKOS document
 
 #### Examples for FREME NER:
 
-While playing with the examples for manipulation with the datasets you can use the [ONLD dataset](http://freme.aksw.org/datasets/ONLD-clean.nt).
+While playing with the examples for manipulation with the datasets you can use the [toy dataset](https://github.com/freme-project/e-Entity/blob/master/src/main/resources/data/small-dataset.nt) or the [ONLD dataset](http://freme.aksw.org/datasets/ONLD-clean.nt).
 
 Example 1. Submit a dataset which will be used for entity linking.
 
