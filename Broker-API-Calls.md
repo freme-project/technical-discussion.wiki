@@ -45,6 +45,9 @@ The following header values are used by all FREME e-Services
     * When parameter informat is set then the Content-Type header is not used by FREME api    
 
 
+***
+
+
 # Tilde e-Translation
 
 Tilde e-Translate has endpoint http://api-dev.freme-project.eu/current/e-translation/tilde.
@@ -54,6 +57,10 @@ Parameters can be submitted via URL or via form-data post body. A list of availa
 * domain: currently not used
 
 Example call for local broker: POST http://api-dev.freme-project.eu/current/e-translation/tilde?input=hello+world&informat=text&source-lang=en&target-lang=de
+
+
+***
+
 
 # e-Entity
 The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}.
@@ -150,6 +157,10 @@ Example 2. Check the list of all available datasets which can be used for entity
 Example 3. Perform entity recognition and linking with a specified dataset.
 
     curl -v "http://api-dev.freme-project.eu/current/e-entity/freme-ner?&informat=text&language=en&dataset=mydataset&input=This+is+Germany." -H "Accept: text/turtle"
+
+
+***
+
 
 # e-Link
 
@@ -550,6 +561,10 @@ More information about the different parameters of the `metadata` parameter can 
 All can be found [here](https://drive.google.com/drive/folders/0B_Fh3PcCczdRb3pQaEhNODRRcU0/0B8CeKhHCOSqUfi1SdkMwYzE0YlJWT053c00wV1J3RDhldjExYWh1Y2VhSENjaXdrWW5oa28/0B8CeKhHCOSqUflV2Y2V1YjBHWnYyekRJTm5qdkI4N2dyZHdFa2pGR0R0RFRoa2ZEZ0U3N0k/0B8CeKhHCOSqUfk5oSDZMMDNBNmMta1B0V0t0SDI2dzg2aG9DTllGdkxNRDNRWGF4TlpEclE?ltmpl=drive).
 - [Alice in Wonderland](https://drive.google.com/open?id=0B-qMtkPK-unYbVROT1J2TTRycDg&authuser=0) (basic xhtml)
 - [A Shared Culture](https://drive.google.com/open?id=0B-qMtkPK-unYdWlHTWMyS2VaV28&authuser=0) (xhtml + audio + video)
+
+
+***
+
 
 # Tilde e-Terminology
 
