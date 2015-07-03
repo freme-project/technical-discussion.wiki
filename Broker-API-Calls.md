@@ -105,7 +105,7 @@ URI http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/{dataset
 Following set of parameters are supported:
 
 * `name`: proposed dataset name. It can be considered as ID for the dataset. It should include only numbers, letters and should NOT include white spaces.
-* `language`: language of the labels in the dataset. The parameter is optional. If the parameter is not specified, all labels without language tag will be used while performing linking. At the moment only following languages are supported: `en/de/fr/es/it`.
+* `language`: language of the labels in the dataset. The parameter is optional. If the parameter is not specified, all labels without language tag will be used while performing linking. At the moment only following languages are supported - FREME NER (`en/de/fr/es/it`), DBpedia Spotlight (`en`).
 * `format`: RDF serialization format of the dataset.
 
 #### Submit/create a dataset
