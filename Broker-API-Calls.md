@@ -107,10 +107,10 @@ Following set of parameters are supported:
 * `name`: proposed dataset name. It can be considered as ID for the dataset. It should include only numbers, letters and should NOT include white spaces.
 * `language`: language of the labels in the dataset. The parameter is optional. If the parameter is not specified, all labels without language tag will be used while performing linking. At the moment only following languages are supported - FREME NER (`en/de/fr/es/it`), DBpedia Spotlight (`en`).
 * `format`: RDF serialization format of the dataset.
-* `properties`: an optional parameter which lists RDF properties which hold the entity names (labels). This list of labels will be considered as names for the entities. An example of such property is http://www.w3.org/TR/skos-reference#prefLabel or http://www.w3.org/2000/01/rdf-schema#label. By default, the skos:prefLabel, skos:altLabel and rdfs:label are considered.
+* `properties`: an optional parameter which lists RDF properties which hold the entity names (labels). This list of labels will be considered as names for the entities. An example of such property is http://www.w3.org/TR/skos-reference#prefLabel or http://www.w3.org/2000/01/rdf-schema#label. By default, the skos:prefLabel, skos:altLabel and rdfs:label are considered. eg. properties=http://www.w3.org/TR/skos-reference#prefLabel,http://www.w3.org/2000/01/rdf-schema#label
 
 #### Submit/create a dataset
-To create a dataset use the POST method, set the `name` and `language` parameter, and submit the dataset in SKOS format which includes `prefLabel` and `altLabel` properties.
+To create a dataset use the POST method, set the `name` and `language` parameter, and submit the dataset in SKOS format which includes `prefLabel`, `altLabel` or `label` properties (unless the param properties is explicitly set).
 
 `POST http://api-dev.freme-project.eu/current/e-entity/freme-ner/datasets/?name={dataset-name}&language={lang}`
 data: RDF (SKOS) document
