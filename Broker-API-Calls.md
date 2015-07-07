@@ -23,26 +23,39 @@ This section defines the default parameter set for all FREME e-Services. The par
     * format of input parameter.
     * possible values
         * text (plaintext)
-        * text/turtle (default)
-        * application/json+ld
+        * text/turtle (default), short form: turtle
+        * application/json+ld, short form: json-ld
+        * application/n-triples, short form: n-triples
+        * application/rdf+xml, short form: rdf-xml
+        * text/n3, short form: n3
 * outformat (short form: o):
     * output format
     * possible values
-        * text/turtle (default)
-        * application/json+ld
+        * text/turtle (default), short form: turtle
+        * application/json+ld, short form: json-ld
+        * application/n-triples, short form: n-triples
+        * application/rdf+xml, short form: rdf-xml
+        * text/n3, short form: n3
 * prefix (short form: p)
     * Controls the url of rdf resources generated from plaintext. Has default value "http://freme-project.eu/"
 
 The following header values are used by all FREME e-Services
 * Accept
     * possible values
-        * text/turtle (default)
-        * application/json-ld
+        * text/turtle (default), short form: turtle
+        * application/json+ld, short form: json-ld
+        * application/n-triples, short form: n-triples
+        * application/rdf+xml, short form: rdf-xml
+        * text/n3, short form: n3
     * When parameter outformat is set then the Accept header is not used by FREME api
 * Content-Type
     * possible values
-        * text/turtle (default)
-        * application/json-üd
+        * text (plaintext)
+        * text/turtle (default), short form: turtle
+        * application/json+ld, short form: json-ld
+        * application/n-triples, short form: n-triples
+        * application/rdf+xml, short form: rdf-xml
+        * text/n3, short form: n3
     * When parameter informat is set then the Content-Type header is not used by FREME api    
 
 
