@@ -594,7 +594,10 @@ All can be found [here](https://drive.google.com/drive/folders/0B_Fh3PcCczdRb3pQ
 
 Annotate text with terminology information using Tilde Terminology service.
 
-Parameters
+Endpoint http://api-dev.freme-project.eu/current/e-terminology/tilde.
+Parameters can be submitted via URL or via post body. A list of available language pairs is [here](https://services.tilde.com/translationsystems).
+* source-lang: source language, e.g. "de","en". Language if text submitted
+* target-lang: target language, e.g. "de", "en". Language for targeted terms
+* domain: currently not used
 
-* sourceLang (e.g. "en")
-* targetLang (e.g. "de")
+Example call for local broker: POST http://api-dev.freme-project.eu/current/e-terminology/tilde?input=hello+world&informat=text&source-lang=en&target-lang=de
