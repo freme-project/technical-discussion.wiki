@@ -598,6 +598,10 @@ Endpoint http://api-dev.freme-project.eu/current/e-terminology/tilde.
 Parameters can be submitted via URL or via post body. A list of available language pairs is [here](https://services.tilde.com/translationsystems).
 * source-lang: source language, e.g. "de","en". Language if text submitted
 * target-lang: target language, e.g. "de", "en". Language for targeted terms
-* domain: currently not used
+* domain: optional. If given - it filters out by domain proposed terms. Available domains here:
+https://term.tilde.com/domains (should pass just ID, eg, TaaS-1001, that means Agriculture)
 
 Example call for local broker: POST http://api-dev.freme-project.eu/current/e-terminology/tilde?input=hello+world&informat=text&source-lang=en&target-lang=de
+
+Example with domains specified:
+http://api-dev.freme-project.eu/current/e-terminology/tilde?input=hello+world&informat=text&source-lang=en&target-lang=de&domain=TaaS-1000
