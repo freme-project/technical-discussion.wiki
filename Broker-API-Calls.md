@@ -42,11 +42,11 @@ This section defines the default parameter set for all FREME e-Services. The par
 The following header values are used by all FREME e-Services
 * Accept
     * possible values
-        * text/turtle (default), short form: turtle
-        * application/json+ld, short form: json-ld
-        * application/n-triples, short form: n-triples
-        * application/rdf+xml, short form: rdf-xml
-        * text/n3, short form: n3
+        * turtle for text/turtle (default)
+        * json-ld for application/json+ld
+        * n-triples for application/n-triples
+        * rdf-xml for application/rdf+xml
+        * n3 for text/n3
     * When parameter outformat is set then the Accept header is not used by FREME api
 * Content-Type
     * possible values
