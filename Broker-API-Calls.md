@@ -15,8 +15,10 @@
 
 This section defines the default parameter set for all FREME e-Services. The parameters have a long and a short form. If both are set, the long form overrides the short form. The API follows the most important points from [NIF API specifications](http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html). All FREME api endpoints accept only HTTP POST requests, however, there are exceptions for some services.
 
+Please note that all parameters submitted via the URLs query string need to be URL encoded according to [RFC 3986](https://tools.ietf.org/html/rfc3986).
+
 * input (short form: i):
-    * input of the e-Service in plaintext or nif. Plaintext needs to be URL encoded according to [RFC 3986](https://tools.ietf.org/html/rfc3986).
+    * input of the e-Service in plaintext or nif.
     * No default
     * Depends on informat and intype
 * informat (short form: f):
