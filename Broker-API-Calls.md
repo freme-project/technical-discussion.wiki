@@ -18,7 +18,7 @@ This section defines the default parameter set for all FREME e-Services. The par
 Please note that all parameters submitted via the URLs query string need to be URL encoded according to [RFC 3986](https://tools.ietf.org/html/rfc3986).
 
 * input (short form: i):
-    * input of the e-Service in plaintext or nif.
+    * input of the e-Service in plaintext or nif
     * No default
     * Depends on informat and intype
 * informat (short form: f):
