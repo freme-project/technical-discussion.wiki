@@ -597,7 +597,7 @@ All can be found [here](https://drive.google.com/drive/folders/0B_Fh3PcCczdRb3pQ
 Annotate text with terminology information using Tilde Terminology service.
 
 Endpoint http://api-dev.freme-project.eu/current/e-terminology/tilde.
-Parameters can be submitted via URL or via post body. A list of available language pairs is [here](https://services.tilde.com/translationsystems).
+Parameters can be submitted via URL or via post body. A list of available language pairs is [here](https://term.tilde.com/resources).
 * source-lang: source language, e.g. "de","en". Language if text submitted
 * target-lang: target language, e.g. "de", "en". Language for targeted terms
 * domain: optional. If given - it filters out by domain proposed terms. Available domains here:
