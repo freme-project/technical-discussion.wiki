@@ -79,7 +79,7 @@ Example call for local broker: POST http://api-dev.freme-project.eu/current/e-tr
 
 
 # e-Entity
-The service has base URI `http://api-dev.freme-project.eu/current/e-entity/{engine-name}.
+The service has base URI `http://api-dev.&freme-project.eu/current/e-entity/{engine-name}.
 
 The service offers two endpoint resources:
 
