@@ -9,6 +9,8 @@ You need
 # Add maven repository credentials
 
 We have a private maven repository. You need to provide username and password for this repository. To do so, please create a file settings.xml with the following content. The location is ~/.m2/settings.xml on linux / mac and USERHOME/.m2/settings.xml on windows systems.
+
+Ask @jnehring for the password.
  
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
@@ -19,7 +21,7 @@ We have a private maven repository. You need to provide username and password fo
     <server>
       <id>freme-nexus</id>
       <username>freme-nexus</username>
-      <password>j$pN.aig</password>
+      <password>THE PASSWORD</password>
     </server>
   </servers>
 </settings>
