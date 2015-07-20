@@ -41,6 +41,10 @@ mvn package
 ```
 This creates the FREME distribution in folder target/FREME-VERSION-full/FREME-VERSION/ where VERSION is the version number of FREME.
 
+# Failing unit tests
+
+FREME relies on some external APIs and when these APIs are unavailable then some unit tests might fail. When this is the case then you can skip the tests using the option `-DskipTests=true`, e.g. `mvn install -DskipTests=true`.
+
 # Start server
 
 ## Linux
