@@ -14,6 +14,8 @@
 
 [Release Howto](https://github.com/freme-project/technical-discussion/wiki/Release-Howto) explains how to do and what happens during a release.
 
+[Configuration options](https://github.com/freme-project/technical-discussion/wiki/Configuration-options) provides an overview over the configuration options of a FREME installation.
+
 # Management
 
 [Future Feature List](https://github.com/freme-project/technical-discussion/wiki/Future-Features-List) collects features that will be integrated in FREME in one of the next versions.
