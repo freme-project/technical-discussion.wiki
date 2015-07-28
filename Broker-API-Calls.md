@@ -533,6 +533,7 @@ Following set of parameters are supported:
 
 - 'htmlZip': the zip file containing the html-files (and additional files)
 - 'metadata': the metadata (JSON) to build the EPUB.
+ - epubVersion: the EPUB version (as String) to be used ("2" for EPUB2; other String or not providing this parameter results in EPUB3)
  - titles: a list of Strings where each String represents one title
  - authors: a list of Strings where each String represents one author
  - illustrators: a list of Strings where each String represents one illustrator
