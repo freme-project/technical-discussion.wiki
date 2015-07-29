@@ -46,7 +46,16 @@ To perform a full release you release one by one all projects that have code cha
     * create a new redirect for the new version. It consists of two lines, one for ProxyPass and one more for ProxyPassReverse
     * update the /current proxy redirect to the new version
 
-## Update API documentation on freme-live
+## Release of API documentation
 
-Documentation is located on /doc/0.1 (for version 0.1). This folder is located in the server under /var/www/html/doc/0.1
+The API documentation resides in https://github.com/freme-project/Documentation. To release it you need to perform the following steps. Replace x by the version number of the Documentation.
 
+* change swagger.yaml to the live version of freme
+    * host: "api.freme-project.eu"
+    * basePath: "/0.x"
+* commit and push the change to GitHub
+* `mvn release:prepare` (normally you can answer all questions with the suggested values)
+* `mvn release:perform -Dgoals=install` The parameter -Dgoals=install will skip artifact deployment
+* Zip the documentation and copy it to freme-dev, folder `/var/www/html/freme-distributions/`
+* Copy the documentation to freme-live, folder `/var/www/html/doc/0.x`
+* Now the documentation is released. Now you should update the swagger.yaml again and change the `host: "api-dev.freme-project.eu` and `basePath: "/current"`. Then git commit and push.
