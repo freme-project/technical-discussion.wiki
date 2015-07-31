@@ -30,3 +30,44 @@ This specifies the maximum file size of a HTTP PUT or POST request send to the F
 ### workspace.location
 
 FREME maintains a workspace folder that stores resource files. E.g. all user uploaded templates are stored in a file in this folder. `workspace.location` configures the location of this workspace folder. This configuration option must be set. It can be set either as a relative path from the FREME installation directory or as an absolute path.
+
+### admin.create, admin.username, admin.password
+
+You can create an admin user from the `application.properties file using the following configuration.
+
+```
+admin.username=admin
+admin.password=password
+admin.create=true
+```
+
+When FREME starts it will check if the user exists in the database and if it has admin rights and create / promote the user to be an admin. The default value for `admin.create` is `false` so by default no admin user will be created.
+
+### mysql database settings
+
+To connect FREME to a mysql database, use the following configuration:
+
+```
+spring.datasource.url=jdbc:mysql://localhost/freme
+spring.datasource.username=username
+spring.datasource.password=password
+spring.datasource.driver-class-name=com.mysql.jdbc.Driver
+```
+
+In the first line, you specify host and database, in the second and thirst line you configure username and password.
+
+### h2 database settings
+
+To make freme use an in-memory h2 database (useful for testing or local installations), add the following configuration:
+
+```
+spring.jpa.hibernate.ddl-auto=create-drop
+spring.datasource.url = jdbc:h2:mem:~/freme
+spring.datasource.driverClassName = org.h2.Driver
+```
+
+When you do not provide any database settings then FREME will use an h2 in-memory database.
+
+### spring.jpa.hibernate.ddl-auto
+
+You can configure FREME to generate database schemas for you using this configuration value. Possible values are `none` (do not auto-generate anything), `update` (update table schema when it is not up to date) and `create-drop` (drop existing schema and create a new schema upon every start). Default value is `none`. For production scenarios we recommend `update`. You can find more information on automatic schema generation in the [offical Spring documentation](http://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html).
