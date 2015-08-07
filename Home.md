@@ -1,7 +1,5 @@
 # Getting started
 
-[Broker API Calls](https://github.com/freme-project/technical-discussion/wiki/Broker-API-Calls) informs about the API calls that the current version of FREME supports.
-
 [FREME on GitHub](https://github.com/freme-project/technical-discussion/wiki/FREME-on-GitHub) explains the structure of the GitHub repositories
 
 # Technical details
