@@ -25,13 +25,3 @@
 
 * Integrate Entityclassifier.eu
 * Deploy it on a FREME server.
-
-# e-Terminology
-
-* Implement first version of e-Terminology
-
-# e-Internationalization
-
-* Create conversion from NIF -> HTML / XLIFF.
-
-# e-Publishing
