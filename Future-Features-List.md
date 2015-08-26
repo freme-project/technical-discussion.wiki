@@ -3,13 +3,7 @@
 # Broker / REST API
 
 * https connections to broker
-* CORS support
-* beautiful API URLs
-* Pipelining
-* Integration tests
 * Integrate NIF validator in Broker and test cases to ensure that all in / out NIF is valid
-* FREME API key
-* Add support for RDF formats N3, NTRIPLES, RDFXML
 * Support more charsets than only UTF-8
 * Read input data from URI / support NIF parameter informat
 * Filter that filters NIF debug / log triples out of the response. 
