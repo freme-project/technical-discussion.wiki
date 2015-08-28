@@ -46,3 +46,7 @@ Holds codes and implementation task issues for e-Internationalization.
 # freme-ner
 
 Holds codes and implementation task issues for FREME Named Entity Recognizer
+
+# pipelines
+
+Holds codes and implementation task issues for the pipelining service.
