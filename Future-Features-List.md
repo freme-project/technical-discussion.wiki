@@ -25,3 +25,12 @@
 
 * Integrate Entityclassifier.eu
 * Deploy it on a FREME server.
+
+# e-Internationalization
+
+* Use e-Internationalization without other services. So users can convert XLIFF / HTML -> NIF.
+* Add additional input formats.
+
+# Additional features
+
+* Plaintext to NIF converter. Is an easy feature but especially programming beginners would appreciate this feature.
