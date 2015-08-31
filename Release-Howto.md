@@ -1,6 +1,20 @@
+# Prerequisites
+
+To release you need to have installed
+
+* Java
+* Maven
+* Git
+
+I have problems performing the release on a windows machine due to its simple command line. Therefore I perform the releases on a linux machine. Further I suggest to setup [passwordless SSH login](https://help.github.com/articles/generating-ssh-keys/) because otherwise this process will ask you often for your GitHub credentials.
+
 # Release of a single project
 
-## Normal release (except Broker)
+## 1. Remove all snapshot dependencies
+
+In a release we generally use only release dependencies and no snapshot dependencies. So you have to change all snapshot dependencies to release dependencies in `pom.xml` before releasing a project.
+
+## 2. Do the release
 
 To release a single project (in this example conversion services), you open up the command line and
 
@@ -19,21 +33,21 @@ This will
 * Push the new pom.xml to GitHub master branch
 * Build a SNAPSHOT artifact and push it to [maven snapshot repository](http://rv1443.1blu.de/nexus/content/repositories/releases/)
 
-Hints
-* Please make sure that your working copy is up to date before performing the release and that you have no uncommited changes in your working copy. In the example above this is achieved via git clone. A git pull followed by a git status (which shows a clean working copy without changes) should do the same.
-* You might want to setup [passwordless SSH login](https://help.github.com/articles/generating-ssh-keys/) because otherwise this process will ask you several times for your GitHub credentials.
-
-## Release of Broker
-
-In a release version all dependencies have to be release versions also. In general all external dependencies of FREME are release dependencies. The FREME dependencies (e.g. the Broker's depdendency on ConversionServices) is usually a SNAPSHOT dependency. Currently the Broker is the only project that has FREME dependencies.
-
-To release the Broker you have to open Broker's pom.xml and take a look at the dependencies section. You have to change all dependency version numbers from SNAPSHOT to release versions. Then you can perform the same steps as in a normal release. Afterwards update all FREME dependencies to the lastest SNAPSHOT versions again.
+Hint: Please make sure that your working copy is up to date before performing the release and that you have no uncommited changes in your working copy. In the example above this is achieved via git clone. A git pull followed by a git status (which shows a clean working copy without changes) should do the same.
 
 # Full release
 
-To perform a full release you release one by one all projects that have code changes since the last release. It is important that you release the broker at last. When you released all projects you have to perform several other steps:
+## 1. Release all projects
 
-## Install FREME on freme-live
+When a freme project depends on another freme project (e.g. `pipelines` project has a dependency on `ConversionServices`) then you need to release at first the `ConversionServices` project. Then you change the of on `ConversionServices` in `pipelines` pom.xml to the new release version. You can use this order to perform the full release:
+
+* ConversionServices
+* e-Internationalization
+* e-Entity
+
+To perform a full release you release one by one all projects that have code changes since the last release. You should release Documentation separately (see below).
+
+## 2. Install FREME on freme-live
 
 * checkout the release tag
 * perform mvn:package
@@ -46,7 +60,7 @@ To perform a full release you release one by one all projects that have code cha
     * create a new redirect for the new version. It consists of two lines, one for ProxyPass and one more for ProxyPassReverse
     * update the /current proxy redirect to the new version
 
-## Release of API documentation
+## 3. Release of API documentation
 
 The API documentation resides in https://github.com/freme-project/Documentation. To release it you need to perform the following steps. Replace x by the version number of the Documentation.
 
