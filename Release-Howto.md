@@ -39,11 +39,16 @@ Hint: Please make sure that your working copy is up to date before performing th
 
 ## 1. Release all projects
 
-When a freme project depends on another freme project (e.g. `pipelines` project has a dependency on `ConversionServices`) then you need to release at first the `ConversionServices` project. Then you change the of on `ConversionServices` in `pipelines` pom.xml to the new release version. You can use this order to perform the full release:
+When a freme project depends on another freme project (e.g. `pipelines` project has a dependency on `ConversionServices`) then you need to release at first the `ConversionServices` project. Then you change the of on `ConversionServices` in `pipelines` pom.xml to the new release version. You can use this order to perform the full release. If you do not need to release a project because nothing has changed since last 
 
 * ConversionServices
 * e-Internationalization
 * e-Entity
+* e-Link
+* epublib-parent (releases epublib-tools and epublib-core also)
+* e-Publishing
+* services
+* pipelines
 
 To perform a full release you release one by one all projects that have code changes since the last release. You should release Documentation separately (see below).
 
