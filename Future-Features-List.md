@@ -14,6 +14,7 @@
 
 * HTTP Monitoring of FREME live API
 * HTTP Monitoring of underlying APIs
+* Implement request queueing to avoid choking the server
 
 # e-Link
 
