@@ -9,6 +9,7 @@
 * Filter that filters NIF debug / log triples out of the response. 
 * Paging to split large NIF http responses in multiple pages
 * Provide synonyms to terms, either in e-Terminology or in e-Link
+* Monitor API usage
 
 # Server / Development Infrastructure
 
