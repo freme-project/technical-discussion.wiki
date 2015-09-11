@@ -6,11 +6,14 @@
 
 | Service        | URL | Comments  |
 | ------------- |:------------:| -----:|
-| Jenkins      | [click](http://api-dev.freme-project.eu:8082) | login with GitHub credentials |
+| Jenkins      | [click](http://api-dev.freme-project.eu:8082) | login with GitHub credentials. Binds on port 8082 |
 | FREME downloadable distributions | [click](http://api-dev.freme-project.eu/freme-distributions/) | password protected |
 | Maven repository - Web UI  | [click](http://api-dev.freme-project.eu/nexus)| password protected |
 | FREME maven snapshot repository | [click](http://api-dev.freme-project.eu/nexus/content/repositories/snapshots/)  | Credentials same as Maven repository - Web UI |
 | FREME maven release repository | [click](http://api-dev.freme-project.eu/nexus/content/repositories/releases/) | Credentials same as Maven repository - Web UI |
+| Development Version of API doc| [click](http://api-dev.freme-project.eu/doc) | |
+| Broker tests | - | binds on port 8000 |
+| FREME dev installation | [click](http://api-dev.freme-project.eu/current) | |
 
 # Live server
 * url: http://api.freme-project.eu
