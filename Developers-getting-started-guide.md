@@ -17,13 +17,20 @@ Ask @jnehring for the password.
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
                   http://maven.apache.org/xsd/settings-1.0.0.xsd">
+
   <servers>
     <server>
       <id>freme-nexus</id>
       <username>freme-nexus</username>
-      <password>THE PASSWORD</password>
-    </server>
+      <password>password</password>
+    </server>    
+    <server>
+      <id>freme-release</id>
+      <username>freme-nexus</username>
+      <password>password</password>
+    </server>    
   </servers>
+
 </settings>
 ```
 
