@@ -2,7 +2,7 @@
 
 You need
 
-- Java Runtime Edition and Java Development Kit (at least 7)
+- Java Runtime Edition and Java Development Kit (at least Java 8)
 - Maven
 - Git
 
