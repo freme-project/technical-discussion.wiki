@@ -2,15 +2,15 @@
 
 Starting FREME is as easy as downloading the FREME distribution and executing a shell script. This guide explains how to start FREME either on your own server or on your own local computer.
 
-## 1. Download FREME distribution
+## Download FREME distribution
 
 You can download the distribution from http://api-dev.freme-project.eu/freme-distributions. In that link you can find several versions of FREME. There are snapshot versions that have SNAPSHOT in the filename. These versions contains the latest development version and is unstable and untested. All files that do not contain SNAPSHOT in the name are release versions. We advise to download the latest release version.
 
-## 2. Start FREME
+## Start FREME
 
 We assume that you have already downloaded FREME and extracted the zip file to a folder. You can start FREME with different profiles. Each profile defines a set of functions that FREME starts. The profiles are also used to deploy FREME in the cloud with a different set of functionality on different servers. The different profiles are
 
-## broker
+## broker Profile
 
 Start the "broker" profile in order to start FREME with all endpoints, user management, and security features. The "broker" profile does not start FREME Named Entity Recognition. You can start the broker profile by running on the command line:
 
@@ -18,7 +18,7 @@ Start the "broker" profile in order to start FREME with all endpoints, user mana
 java -jar FREME*.jar eu.freme.broker.Broker
 ``` 
 
-## fremener
+## fremener Profile
 
 The "fremener" profiles starts FREME only with the API endpoints for FREME Named Entity Recognition. It does not start security features.  You can start the fremener profile by running on the command line: 
 ``` 
