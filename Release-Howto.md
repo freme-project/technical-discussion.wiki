@@ -10,7 +10,28 @@ I have problems performing the release on a windows machine due to its simple co
 
 # Release of a single project
 
-## 1. Remove all snapshot dependencies
+## 1. Check and update license headers
+
+All source code files have to include the Apache 2.0 license header. This can be checked easily by
+
+```
+mvn license:check
+```
+If any errors caused by missing license headers occure, the header can be added by
+```
+mvn license:format
+```
+
+Then recheck. If any errors remain, they are probably caused by files with unknown extensions like resource files, for instance. Exclude the files, which do not have to contain the license header, in the configuration area of the license-maven-plugin via <exclude></exclude> in the pom.xml file. Then perform
+
+```
+git commit -m "updated license headers"
+git push origin master
+```
+
+To upload the changes to GitHub.
+
+## 2. Remove all snapshot dependencies
 
 In a release we generally use only release dependencies and no snapshot dependencies. So you have to change all snapshot dependencies to release dependencies in `pom.xml` before releasing a project. Then perform
 
@@ -21,7 +42,7 @@ git push origin master
 
 To upload the changes to GitHub.
 
-## 2. Do the release
+## 3. Do the release
 
 To release a single project (in this example conversion services), you open up the command line and
 
