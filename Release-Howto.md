@@ -12,7 +12,14 @@ I have problems performing the release on a windows machine due to its simple co
 
 ## 1. Remove all snapshot dependencies
 
-In a release we generally use only release dependencies and no snapshot dependencies. So you have to change all snapshot dependencies to release dependencies in `pom.xml` before releasing a project.
+In a release we generally use only release dependencies and no snapshot dependencies. So you have to change all snapshot dependencies to release dependencies in `pom.xml` before releasing a project. Then perform
+
+```
+git commit -m "remove snapshot dependencies"
+git push origin master
+```
+
+To upload the changes to GitHub.
 
 ## 2. Do the release
 
