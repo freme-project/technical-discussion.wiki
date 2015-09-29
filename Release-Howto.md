@@ -25,7 +25,7 @@ mvn license:format
 Then recheck. If any errors remain, they are probably caused by files with unknown extensions like resource files, for instance. Exclude the files, which do not have to contain the license header, in the configuration area of the license-maven-plugin via <exclude></exclude> in the pom.xml file. Then perform
 
 ```
-git commit -m "updated license headers"
+git commit -m "update license headers"
 git push origin master
 ```
 
