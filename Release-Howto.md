@@ -96,8 +96,10 @@ To perform a full release you release one by one all projects that have code cha
 ## 3. Release of API documentation
 
 The API documentation resides in https://github.com/freme-project/Documentation. To release it you need to perform the following steps. Replace x by the version number of the Documentation.
-
-* change swagger.yaml to the live version of freme
+* change _config.yml to the live version of freme:
+    * url: "api.freme-project.eu"
+    * apiurl: "/0.x"
+* change swagger/swagger.yaml to the live version of freme
     * host: "api.freme-project.eu"
     * basePath: "/0.x"
 * commit and push the change to GitHub
@@ -105,4 +107,6 @@ The API documentation resides in https://github.com/freme-project/Documentation.
 * `mvn release:perform -Dgoals=install` The parameter -Dgoals=install will skip artifact deployment
 * Zip the documentation and copy it to freme-dev, folder `/var/www/html/freme-distributions/`
 * Copy the documentation to freme-live, folder `/var/www/html/doc/0.x`
-* Now the documentation is released. Now you should update the swagger.yaml again and change the `host: "api-dev.freme-project.eu` and `basePath: "/current"`. Then git commit and push.
+* Now the documentation is released. Now you should 
+    * update the swagger/swagger.yaml again and change the `host: "api-dev.freme-project.eu` and `basePath: "/current"`. Then git commit and push. 
+    * update the _config.yaml again and change the `url: api-dev.freme-project.eu` and `apiurl: current` 
