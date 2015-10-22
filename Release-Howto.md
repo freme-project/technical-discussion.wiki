@@ -8,6 +8,10 @@ To release you need to have installed
 
 I have problems performing the release on a windows machine due to its simple command line. Therefore I perform the releases on a linux machine. Further I suggest to setup [passwordless SSH login](https://help.github.com/articles/generating-ssh-keys/) because otherwise this process will ask you often for your GitHub credentials.
 
+### Update 3rd party licenses files
+
+Update [the relevant sheet of this table](https://docs.google.com/spreadsheets/d/1j2XPwjRLTjyxFm0ceFf_Ts1tmigZEc-YatAWEaciz8k/edit#gid=397366127) with the [Maven Apache License Util](https://github.com/ArneBinder/MavenApacheLicenseUtil), then manually enhance the added rows. Finally generate the needed files. The exact workflow is discribed [here](https://github.com/ArneBinder/MavenApacheLicenseUtil).
+
 # Release of a single project
 
 ## 1. Check and update license headers
