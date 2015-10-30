@@ -3,13 +3,12 @@
 # Broker / REST API
 
 * https connections to broker
-* Integrate NIF validator in Broker and test cases to ensure that all in / out NIF is valid
 * Support more charsets than only UTF-8
 * Read input data from URI / support NIF parameter informat
 * Filter that filters NIF debug / log triples out of the response. 
 * Paging to split large NIF http responses in multiple pages
 * Provide synonyms to terms, either in e-Terminology or in e-Link
-* Monitor API usage
+* Monitor API usage, e.g. using Google Analytics
 
 # Server / Development Infrastructure
 
@@ -20,8 +19,6 @@
 # e-Link
 
 * GUI for manipulation with templates?
-* support for Linked Data Fragments
-* Have SPARQL endpoint on FREME server.
 
 # e-Entity
 
