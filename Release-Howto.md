@@ -103,6 +103,7 @@ The API documentation resides in https://github.com/freme-project/Documentation.
 * change _config.yml to the live version of freme:
     * url: "api.freme-project.eu"
     * apiurl: "/0.x"
+    * baseurl: "/doc/0.x"
 * change swagger/swagger.yaml to the live version of freme
     * host: "api.freme-project.eu"
     * basePath: "/0.x"
